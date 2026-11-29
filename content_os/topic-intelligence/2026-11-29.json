@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:20:53.736241+08:00",
+  "generated_at": "2026-11-29T11:51:51.114081+08:00",
   "local_date": "2026-11-29",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -71,13 +71,13 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
               "query": "毛泽东选集 人生 思想 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             },
             {
               "query": "毛选 调查研究 工作 方法 公众号",
@@ -107,6 +107,18 @@
       },
       "articles": [],
       "fallback_news_signals": [
+        {
+          "title": "学廉知纪明底线，知行合一赴基层——中国清洁发展机制基金管理中心组织青年开展廉洁教育与基层工作方法专题学习活动 - 中国清洁发展机制基金",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xSWdLYXVXczFuMVdQc19SN2NtRFozMklqa29QZ2JGOXNmUV9qeUVPQUJTeXNZazV1MWo4MDVVdmE4MGlITjJ5YQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 11 Sep 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
         {
           "title": "中央第五十三指导组调研指导清华公管学院主题教育读书班专题二集中学习研讨 - 清华大学公共管理学院",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RMzBtd0x6cDBPT1E5djZGRFhQbTVGS1FJM0ctT3lWQ0dCSTRtUnNnS0pOMTBLNTNOUTB2SlQ2Wnp1MGhla3BhajFkbUJ2R3hjdzZxSF9MNFNybkd1UDJjQw?oc=5",
@@ -144,11 +156,11 @@
           "reference_only": true
         },
         {
-          "title": "第一观察 | 让读书成为一种生活方式 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTdydkw2RjljWURIZ215REVFNy1vTV9PblZoaTRqQk5ta292c1A3akpmMVFuZVZGeHVKMER5WmY2UFJnVFFodVVyelhrRDBuR2NFZU91cUZiOVVQTkVoSkVRWGJlUHFqaFZjWUhQVkhXelgzRmljS2FUakZ4U2NNR3dVVXZrdHl6cFlmUkJR?oc=5",
+          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Wed, 23 Apr 2025 07:00:00 GMT",
+          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -156,23 +168,11 @@
           "reference_only": true
         },
         {
-          "title": "人民周刊 - 人民日报",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83U0hBZ2FsQ2ZNb1Q1RERnMGRZTlRId1JsOW5jbnJBM0lCZ25jNXlURVdGb0lSTzMyZ3RqOGU0T29JZk5sTkRLZENJWnJIRDhaZjZTX21yYk8xeTlRQlpLZGJzUmNxenV6TV9aSDMzTkY1eTR4OUI4?oc=5",
+          "title": "海关总署党委学习贯彻习近平新时代中国特色社会主义思想主题教育读书班开班（图） - 中华人民共和国海关总署",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1g2THFVQTBua1RxeEtkUFlqUDNkallKRDUwY3g0bVh2OWNralZBd2ViRlV0R09SaFZfSzh1LXRSdjV0Q0R0Skt6N2FfdS1MNXJScDdhVnVmb1BLSjBvTG9zcVVOUVNiTldiNFJQZm1hTld2Qzd4Zk00Y3lhMlZqU0dZYw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 20 Jun 2023 06:04:26 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "马克思主义学院举办学习贯彻习近平新时代中国特色社会主义思想主题教育第二期读书班暨党总支理论中心组专题学习 - 对外经济贸易大学新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNXYxa3hKUnFFOVBkbVJtWHBTaDQ2V05XUHFTSVZEZEpsNzE5alQwTFFPQmFfTkZ2b2d5SkgxcEpBQ0NfYkFiN2Mybmp6TVIzdmpKUG1xaVpORXhC?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 09 May 2023 07:00:00 GMT",
+          "indexed_at": "Tue, 25 Apr 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -316,18 +316,6 @@
           "reference_only": true
         },
         {
-          "title": "36氪研究院:《2026年中国AI Agent行业发展研究报告｜投资分析》 - 发现报告",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGw1TjJocmhJSkQxUGFma2NBMHc1dTJxSEFSclZQd0Q0ZGcwMmF1b2Y5Vzh5ZHV0VUg3em9iTlI2MEY3OXdGZ19zQThfNXBR?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Sat, 26 Sep 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "Anthropic出手，一批Agent创业公司死去 - 智源社区",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aUWxWU3hIa2RRSjB5T0pGZUdFSjdsMjNLMURTZ3dsd1R0MkdSdnotcjRoYXcyXy1OZG1Lck9oaDdpcXFpZ2hlVw?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -369,6 +357,18 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Tue, 03 Mar 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "AI Agent技术正在重构企业级SaaS的产品形态与商业模式 - 虎嗅",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Z254aFg1M3ZIN1lXdHM4aUlFeUppcV9CdVRuMFpJMnJINE03Um1lX1VtUEg3R0s3eHZqbGpRa1NhanJ6cDNXcWNfZEt6MmNVZjd0bA?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Mon, 02 Mar 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -512,11 +512,11 @@
           "reference_only": true
         },
         {
-          "title": "北京个人怎么交五险一金，没有单位也能全缴，四步搞定不跑冤枉路 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5za2xabnBIb1J3YlVid0cwb2RuS0JiQnhtUWVYbWZyckN0Rzc3Y3R4aklVWDhfNDZWRGdzNEVHclZoaFNBMmNSYndIV1Z1LV90Vm1UU0dB?oc=5",
+          "title": "【民生连线】你跳过槽吗？社保医保公积金档案可得上心办！详情请进-在线访谈 - 沈阳市人民政府",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xdTdCemxyUzVYc1VZcUdxMU9Ec1loV3hKSVZTUGFDalgyeWN3Vi1fWENDVkd1RUNQRVpnR3BSNERNRmJPVGFlOEZFNVM4UnR0alRJd0h5ZDU4M1paQmhPMnhKbXJXVTU1RGo4bFV5ZGg1UkNYc2c?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "indexed_at": "Wed, 21 Jul 2021 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -524,11 +524,11 @@
           "reference_only": true
         },
         {
-          "title": "2026唐山社保、公积金缴费基数 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5",
+          "title": "时刻帮丨社保断了有什么影响？怎么补缴？ - 红网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bGpnQXR0OGRJUEUxVkpzbzVmX1J4MG9GMElaRkZ2VDdUSnd5TUpReXBnMDdfRnZNS3ZyamVueTRWQ0diUWRpMzJiV1pNT1JwSzc1TzJxb2J4RTVtSTRleXBR?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "indexed_at": "Wed, 18 Sep 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -536,11 +536,11 @@
           "reference_only": true
         },
         {
-          "title": "2026年上海社保新政解读：养老金、公积金、生育保险、高温津贴！ - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdDBma2ZHaGx6bU9idk55UmFpWE9pMnFwZXBDLVZXZHhOTnNuT012bkY3WUo5MC1QQjlxRHRhY0d6VnRqSkhPRnRrSHBjYkNYdW5yX3B3?oc=5",
+          "title": "2026社保大调整！六险一金正式上线，6月1日落地，家家户户都受益 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlM2NsTnk1Ykc2S2lvYzdyMUFhamxvT0RTcHh6V2lkU2ZmU1UtNlRyRElmT0ZqSGR4dEJ4VWQ1V3JOYTllWV9QQkx4Qk9vUUVrSkMtUlFR?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 14 Sep 2026 07:00:00 GMT",
+          "indexed_at": "Wed, 22 Apr 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -548,11 +548,11 @@
           "reference_only": true
         },
         {
-          "title": "养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5",
+          "title": "2026年社保缴费新基数 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Qy1pODhmYWhFS3IwaVZCM3JDbEVGQ1NGeEtLVi1OREUtUVU1WU9hUy1HZGZhdEhaMVhaZjlwbGFDX09kVFBNS0R6ckM2eE1lejVhOGFfYTh4UnBGcGticmxzdmFaQzZzb1hUQ1BRamplMURuQXc?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 06 Feb 2026 08:00:00 GMT",
+          "indexed_at": "Tue, 13 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -562,6 +562,16 @@
       ],
       "fallback_news_count": 5,
       "image_candidates": [
+        {
+          "title": "File:Bulacan Public Employment Service Office 11.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "creator": "FBenjr123",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
         {
           "title": "File:Bulacan Public Employment Service Office 12.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -596,16 +606,6 @@
           "title": "File:Bulacan Public Employment Service Office 17.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "creator": "FBenjr123",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Bulacan Public Employment Service Office 18.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -684,6 +684,18 @@
       "articles": [],
       "fallback_news_signals": [
         {
+          "title": "中国历史上最纷乱的时代之一，12本书读懂魏晋南北朝 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BRXROLXBtN2trRGx0clNGVl9jQzZ3TGN4d2poVWplTTNRMk5tMTc0a3ZZSmlzX01uM28yVFMzQzg2alRQY3FYWDZsbDJ3NnE1Nlg1enVn?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -737,18 +749,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Wed, 08 Dec 2021 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "25秒售空2万口，一条视频捧红“传家锅” - 36氪",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Mon, 08 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -928,11 +928,11 @@
           "reference_only": true
         },
         {
-          "title": "两会热话题丨 尽力减轻家庭“三育”负担，代表委员这样说 - 四川新闻",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wbWhvWW56YWxPSFNwb1UwQlMtN0tvenJMb096cVBpOFlTbE9NLXJRZEpYc0xqSUtySUVxSlB5Rlh3Qm9ZNGI2ZlM3N1lKYlhETHV6NmsxMUgtdER1aUctaXNTSQ?oc=5",
+          "title": "倡导积极婚育观 精准施策稳生育 - 人民日报",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 23 Jan 2025 08:00:00 GMT",
+          "indexed_at": "Mon, 05 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -940,11 +940,11 @@
           "reference_only": true
         },
         {
-          "title": "生育支持政策体系加快完善（健康焦点） - 中国共产党新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZzRRVzdzdzFZbWdBUmJvTzEwWERPQ0FKNUktdVlDSUliczZvcXplanpSWVFmVG1iOTZCNHoyYURFN1N2OHZMS2x4cDFQaUhpUXlRdWFLYmwwSHh3eDFNVUZJeVZ2dWFmT2c?oc=5",
+          "title": "总和生育率1.3意味着什么？“想生不敢生”如何破解 - 央广网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXa1pjVms4WkRXOEhMaEF5MEZCcmYzZEJIblJFWFRjMXBuRHhhUGxMdWhnZ252ckpERmM0WXQzcW1JZFVTVXhoMUNLbHVqdjRZUVFXb1BVNHRrWjVJajRKZjQ2SGE3ZFNESFhUaUV1X0M5Zw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 10 Jan 2025 08:00:00 GMT",
+          "indexed_at": "Tue, 29 Oct 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

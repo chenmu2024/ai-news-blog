@@ -1,12 +1,17 @@
 {
-  "generated_at": "2026-11-30T12:55:09.631585+08:00",
-  "local_date": "2026-11-30",
+  "generated_at": "2026-12-01T18:45:14.479114+08:00",
+  "local_date": "2026-12-01",
   "monetary_cost": "no paid API",
   "auto_publish": false,
   "public_ranking_discovery": {
     "status": "unavailable",
     "pages_found": 0,
     "errors": [
+      {
+        "day": "2026-11-30",
+        "status": "unavailable",
+        "reason": "ranking marker or expected day absent; do not trust snapshot"
+      },
       {
         "day": "2026-11-29",
         "status": "unavailable",
@@ -24,11 +29,6 @@
       },
       {
         "day": "2026-11-26",
-        "status": "unavailable",
-        "reason": "ranking marker or expected day absent; do not trust snapshot"
-      },
-      {
-        "day": "2026-11-25",
         "status": "unavailable",
         "reason": "ranking marker or expected day absent; do not trust snapshot"
       }
@@ -108,18 +108,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "学廉知纪明底线，知行合一赴基层——中国清洁发展机制基金管理中心组织青年开展廉洁教育与基层工作方法专题学习活动 - 中国清洁发展机制基金",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xSWdLYXVXczFuMVdQc19SN2NtRFozMklqa29QZ2JGOXNmUV9qeUVPQUJTeXNZazV1MWo4MDVVdmE4MGlITjJ5YQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 11 Sep 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "中央第五十三指导组调研指导清华公管学院主题教育读书班专题二集中学习研讨 - 清华大学公共管理学院",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RMzBtd0x6cDBPT1E5djZGRFhQbTVGS1FJM0ctT3lWQ0dCSTRtUnNnS0pOMTBLNTNOUTB2SlQ2Wnp1MGhla3BhajFkbUJ2R3hjdzZxSF9MNFNybkd1UDJjQw?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -132,11 +120,11 @@
           "reference_only": true
         },
         {
-          "title": "[主题教育]分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5",
+          "title": "校党委理论学习中心组和校领导班子读书班开展调研学习 - 北航新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdURzaUF5N1FuUXViUXRDTlhYUnB3a2pBUFpybjU0NWhtQ1hQM0h5UUw3UXBGdk5YM2MxYUt0MTZtdk9qbktSd1VFZ0h3d2xfdm54cHNsSQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Sat, 06 May 2023 07:00:00 GMT",
+          "indexed_at": "Tue, 14 Apr 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -168,11 +156,23 @@
           "reference_only": true
         },
         {
-          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
+          "title": "人民周刊 - 人民日报",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83U0hBZ2FsQ2ZNb1Q1RERnMGRZTlRId1JsOW5jbnJBM0lCZ25jNXlURVdGb0lSTzMyZ3RqOGU0T29JZk5sTkRLZENJWnJIRDhaZjZTX21yYk8xeTlRQlpLZGJzUmNxenV6TV9aSDMzTkY1eTR4OUI4?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
+          "indexed_at": "Tue, 20 Jun 2023 06:04:26 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "马克思主义学院举办学习贯彻习近平新时代中国特色社会主义思想主题教育第二期读书班暨党总支理论中心组专题学习 - 对外经济贸易大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNXYxa3hKUnFFOVBkbVJtWHBTaDQ2V05XUHFTSVZEZEpsNzE5alQwTFFPQmFfTkZ2b2d5SkgxcEpBQ0NfYkFiN2Mybmp6TVIzdmpKUG1xaVpORXhC?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 09 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -316,6 +316,18 @@
           "reference_only": true
         },
         {
+          "title": "36氪研究院:《2026年中国AI Agent行业发展研究报告｜投资分析》 - 发现报告",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGw1TjJocmhJSkQxUGFma2NBMHc1dTJxSEFSclZQd0Q0ZGcwMmF1b2Y5Vzh5ZHV0VUg3em9iTlI2MEY3OXdGZ19zQThfNXBR?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 26 Sep 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "Anthropic出手，一批Agent创业公司死去 - 智源社区",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aUWxWU3hIa2RRSjB5T0pGZUdFSjdsMjNLMURTZ3dsd1R0MkdSdnotcjRoYXcyXy1OZG1Lck9oaDdpcXFpZ2hlVw?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -340,23 +352,11 @@
           "reference_only": true
         },
         {
-          "title": "18 岁创业者用 OpenClaw 管 16 个 AI Agent，一个人的 Agent 公司怎么运转 - InfoQ.cn",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNEE5Y28tbXgtZGxHdTlha2FNcW1YMkVNQzZodEpMWk9QV0tRbG84N0VReTV4OHJja24xNW9qaG9ZY3VzSENlUlVmZWpkbHFWakdlSEVOeU1yRWNpMEE?oc=5",
+          "title": "专家探讨To Agent时代App与SaaS的价值重构与商业变革 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14eHF6bzRfZHllbG5JTDJBendoRW9QaWJ3ajVWRXZCbkpha3Y4TjlaNmFtMVpLM1FZX2ZwSzZvcFJlWENGWmxGU0g5UEtCRnZxS1dBeA?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 13 Mar 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "AI Agent时代下SaaS行业的要素稀缺性转移与数据资产价值重估 - 虎嗅",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Sk9PeW56emRWaW5NbDZQU0p3amwwZWxhZC1ROE1jbVhBZWw1cVpndzB0Rk1heVZZTlBHWXNrRTN2a3FkZ1BnNXdGQVdTbTNFNERnQQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Sun, 22 Mar 2026 07:00:00 GMT",
+          "indexed_at": "Tue, 26 May 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -512,6 +512,18 @@
           "reference_only": true
         },
         {
+          "title": "养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 06 Feb 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "【民生连线】你跳过槽吗？社保医保公积金档案可得上心办！详情请进-在线访谈 - 沈阳市人民政府",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xdTdCemxyUzVYc1VZcUdxMU9Ec1loV3hKSVZTUGFDalgyeWN3Vi1fWENDVkd1RUNQRVpnR3BSNERNRmJPVGFlOEZFNVM4UnR0alRJd0h5ZDU4M1paQmhPMnhKbXJXVTU1RGo4bFV5ZGg1UkNYc2c?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -541,18 +553,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Wed, 22 Apr 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "2026年社保缴费新基数 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Qy1pODhmYWhFS3IwaVZCM3JDbEVGQ1NGeEtLVi1OREUtUVU1WU9hUy1HZGZhdEhaMVhaZjlwbGFDX09kVFBNS0R6ckM2eE1lejVhOGFfYTh4UnBGcGticmxzdmFaQzZzb1hUQ1BRamplMURuQXc?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 13 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -684,11 +684,11 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
+          "title": "AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
+          "indexed_at": "Tue, 18 Nov 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -696,11 +696,11 @@
           "reference_only": true
         },
         {
-          "title": "AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5",
+          "title": "普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 18 Nov 2025 08:00:00 GMT",
+          "indexed_at": "Fri, 23 Oct 2026 07:46:35 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -720,11 +720,11 @@
           "reference_only": true
         },
         {
-          "title": "为什么成功人士都爱读历史？清华大学历史系教授张国刚读书日谈读书 - 每日经济新闻",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HQXlHRmgweUFiNGlhVjZIc09pMHZOekVHTFdfYTF2WmZxNHBYOXZNcTVnVzFxR1BMV1U4Z1JBb0JfenNyMnJ0bGI3ZkU3ZWNsZXRwM2hqNEMtcmptbHVGbG5iZ3ZFQQ?oc=5",
+          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Sun, 23 Apr 2023 07:00:00 GMT",
+          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -732,11 +732,11 @@
           "reference_only": true
         },
         {
-          "title": "“洗白”纣王妲己？《隐秘的细节》总导演：给帝王写的历史早过时了 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bi16OXlEdkYySnJ5U1BlYWpoMWlYZzBPcGYxY2MzTjczb0cyTVpMNjgxRGJ1T2lJNUN3b2JXeVlieG9xU1E5V3VyRmhiM0JsTjlsRGFJeHJ0WHUtUmdUYTNwY1pkZw?oc=5",
+          "title": "为什么成功人士都爱读历史？清华大学历史系教授张国刚读书日谈读书 - 每日经济新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HQXlHRmgweUFiNGlhVjZIc09pMHZOekVHTFdfYTF2WmZxNHBYOXZNcTVnVzFxR1BMV1U4Z1JBb0JfenNyMnJ0bGI3ZkU3ZWNsZXRwM2hqNEMtcmptbHVGbG5iZ3ZFQQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Wed, 08 Dec 2021 08:00:00 GMT",
+          "indexed_at": "Sun, 23 Apr 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -843,7 +843,7 @@
           ]
         },
         "google_news_index": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
           "attempts": [
             {
@@ -853,8 +853,8 @@
             },
             {
               "query": "孕产 生育保险 多子女购房补贴 申请 户籍 官方 公众号",
-              "status": "ok",
-              "count": 0
+              "status": "error",
+              "message": "HTTP Error 429: Too Many Requests"
             }
           ]
         },

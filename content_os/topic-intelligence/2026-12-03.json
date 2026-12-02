@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:22:54.406979+08:00",
+  "generated_at": "2026-12-03T01:54:04.155433+08:00",
   "local_date": "2026-12-03",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -97,7 +97,7 @@
         },
         "general_news_fallback": {
           "status": "ok",
-          "count": 5,
+          "count": 6,
           "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "public_rankings": {
@@ -113,6 +113,30 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Tue, 14 Apr 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "学廉知纪明底线，知行合一赴基层——中国清洁发展机制基金管理中心组织青年开展廉洁教育与基层工作方法专题学习活动 - 中国清洁发展机制基金",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xSWdLYXVXczFuMVdQc19SN2NtRFozMklqa29QZ2JGOXNmUV9qeUVPQUJTeXNZazV1MWo4MDVVdmE4MGlITjJ5YQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 11 Sep 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "[主题教育]分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 06 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -144,23 +168,11 @@
           "reference_only": true
         },
         {
-          "title": "人民周刊 - 人民日报",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83U0hBZ2FsQ2ZNb1Q1RERnMGRZTlRId1JsOW5jbnJBM0lCZ25jNXlURVdGb0lSTzMyZ3RqOGU0T29JZk5sTkRLZENJWnJIRDhaZjZTX21yYk8xeTlRQlpLZGJzUmNxenV6TV9aSDMzTkY1eTR4OUI4?oc=5",
+          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 20 Jun 2023 06:04:26 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "动物所领导班子开展主题教育读书班 - 中国科学院",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjJPb0Zyb1R6VGpBRThOZEZYRmtTeWJmdVBEYW1EcW13ZEdRM28wM0xHYl9kYm1MWVNvdHlUVE1MRl9rdW5fNmYzblJ1UWJCZFZCeWMzMDJFNFB1Z1lES2ZUYUtjVXVqaHNZQjRPVWtCVWQ3TnJ3akkybmxvUndyMDNBRQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Wed, 17 May 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -168,7 +180,7 @@
           "reference_only": true
         }
       ],
-      "fallback_news_count": 5,
+      "fallback_news_count": 6,
       "image_candidates": [
         {
           "title": "File:BritNatural History Museum2.jpg",
@@ -551,9 +563,9 @@
       "fallback_news_count": 5,
       "image_candidates": [
         {
-          "title": "File:Bulacan Public Employment Service Office 11.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
+          "title": "File:Bulacan Public Employment Service Office 12.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_12.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -672,18 +684,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 18 Nov 2025 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -696,11 +696,11 @@
           "reference_only": true
         },
         {
-          "title": "30岁后，建议多读读《资治通鉴》 - 三联生活周刊",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ejlyUnE4cE10MVUyVVpVMHhLa3RIMFJZZk9OTnN1ZDU4eXRoMk5FQjk4LXh5Z2cyQlhGYzVPV3k2X3dxYUtDTGZzcFFZeGVnd3YwZy02Sk9NSU5SSjJQc0M1dGhxYWlMODRfWExn?oc=5",
+          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
+          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -708,11 +708,23 @@
           "reference_only": true
         },
         {
-          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
+          "title": "AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
+          "indexed_at": "Tue, 18 Nov 2025 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "30岁后，建议多读读《资治通鉴》 - 三联生活周刊",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ejlyUnE4cE10MVUyVVpVMHhLa3RIMFJZZk9OTnN1ZDU4eXRoMk5FQjk4LXh5Z2cyQlhGYzVPV3k2X3dxYUtDTGZzcFFZeGVnd3YwZy02Sk9NSU5SSjJQc0M1dGhxYWlMODRfWExn?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -916,11 +928,11 @@
           "reference_only": true
         },
         {
-          "title": "两会热话题丨 尽力减轻家庭“三育”负担，代表委员这样说 - 四川新闻",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wbWhvWW56YWxPSFNwb1UwQlMtN0tvenJMb096cVBpOFlTbE9NLXJRZEpYc0xqSUtySUVxSlB5Rlh3Qm9ZNGI2ZlM3N1lKYlhETHV6NmsxMUgtdER1aUctaXNTSQ?oc=5",
+          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 23 Jan 2025 08:00:00 GMT",
+          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -928,11 +940,11 @@
           "reference_only": true
         },
         {
-          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 华龙网",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV9xampyQzJWa1BtU2pCaldObkhTbFJfQ3RnSDNWVWtMYWFYcFpIVGhpQlp0QzVTa1hSNUxQeUZXQ2tabTZMVTROcmx4SHRhS19tVFgzaUVfVkZKTjhwNWxRVGo0WHpkRG91MTFmOUx4VjBsbFdFQ1hzVV9ZdHd4S1EyLWJJUFJjV1NwOXdVdXpudw?oc=5",
+          "title": "倡导积极婚育观 精准施策稳生育 - 人民日报",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
+          "indexed_at": "Mon, 05 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -1064,30 +1076,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "职场人婚育生活状态洞察：54.46%家庭开支为男女双方AA，近四成男性愿当全职爸爸 - 21财经",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3gxRTcydnp2cE1qT0JwdG52d2U4eGttOEpqVXpNZTgyTWpTUEZuRkxRbzZGTzVWdC1ja3BxNFZEbnZndWVEdUF0R3J4RlcyOUw5X2EzTTFyemM5RFRlRjJMTTlXLWgzNTFNQXRIbXB0VU93M2RmY25SdXRCaTVXbjBwQmNINTRJc0VGcDlB?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 07 Jan 2022 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "“男士优先”：中国女性面临的职场歧视和婚姻困局 - 纽约时报中文网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cmtoX0NBZ1VzOTZtVXMzTWxfa20yZm1YQVhGbHA3MzhZZmtKbHlPZFJ5QTlaOUZoRHRjUmUtM2NMM1MwenR1dFEySkRYOFZRUzUxUUo5WkRrNnNCUkV1NmNQdGhIV3hydGFrMWxZcTZQdjQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Wed, 17 Jul 2019 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "学者聚焦：新女性的家庭观 - 中国青年报",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VQjlFMFZoZlNPb0xITGs2VW8tcm4wSFBxNGp0YXZtQjVlczRvVENyY1ZnSmlXVXNyNEZPM1U3MElDanp3Wm9HblpmRmFNMk5Ydi1RTVRBa3Z4aVl6VG9POVk1VUFvWldwSTNrNDhXQkgxenh0dENoeGJn?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -1124,11 +1112,35 @@
           "reference_only": true
         },
         {
-          "title": "结婚的女性，配说独立吗？上野千鹤子来信了 - 广州日报新花城",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUl0SXBENWlRSDRzdlJWcUNiTC05WnBXODhrb1dTa0Frd1h4cjRIQkE5RW9sUzNzWnp5cVQ5M2hyb3Zsa3VFcHoxcU9MT3RrLUJ2NFdkV2VCY0JrU0ZzWGtoazRKdm1RSVV0Z0xTdXNtWXMzZHNiMDNHazY1TG03aHdNdmJxOW5kNEE?oc=5",
+          "title": "百年历程：女性如何平衡家庭和事业 - 经济观察网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BWVdCdWROUlF5Qm1mZklScUtlV0ZOOVlWeHRWVk9sWjk5RVhvOGZRTTl5TkdrS2Y4cEljTXZtOWRfRkY5Z1V0MG5rU1dUVm9qOHZKcG9DSGZaZVZW?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 08 Jan 2024 08:00:00 GMT",
+          "indexed_at": "Mon, 13 Nov 2023 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "文化动态 - 中国网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zVEVkRGNRWjFKTHo2blUxX0FYb3BNUHZGVHN2bHltRXdyN0I4TXdZTFhqUzY4T0F6bEptVHp3OVJzSXlqLUxwc19pNnVoLUcxM1VFYjVMOG14UDBMbDdRODBISHBSQQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 23 Jun 2015 12:48:08 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "书评丨女性探索事业与家庭双赢之历程 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3pwVDVnb2hDdmJ5SmxOQUYxREpSdEttc1pVUFk2ODA2dU1vUzRRUi1zRmxRcHlOSmtORnJiRlBXd05hbnhYczN3ZmJTcXk4R3dxWlZvZWVtcGpMMkVrTF9DMVpJWjRJMm9EcWdMeUJONGFBZE1zWFF1ZmFPaUViMFBlUQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 04 Nov 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

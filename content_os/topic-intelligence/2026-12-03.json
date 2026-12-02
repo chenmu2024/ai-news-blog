@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:54:04.155433+08:00",
+  "generated_at": "2026-12-03T02:21:58.759454+08:00",
   "local_date": "2026-12-03",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -489,7 +489,7 @@
         },
         "general_news_fallback": {
           "status": "ok",
-          "count": 5,
+          "count": 6,
           "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "public_rankings": {
@@ -512,11 +512,11 @@
           "reference_only": true
         },
         {
-          "title": "时刻帮丨社保断了有什么影响？怎么补缴？ - 红网",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bGpnQXR0OGRJUEUxVkpzbzVmX1J4MG9GMElaRkZ2VDdUSnd5TUpReXBnMDdfRnZNS3ZyamVueTRWQ0diUWRpMzJiV1pNT1JwSzc1TzJxb2J4RTVtSTRleXBR?oc=5",
+          "title": "2026年上海社保新政解读：养老金、公积金、生育保险、高温津贴！ - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdDBma2ZHaGx6bU9idk55UmFpWE9pMnFwZXBDLVZXZHhOTnNuT012bkY3WUo5MC1QQjlxRHRhY0d6VnRqSkhPRnRrSHBjYkNYdW5yX3B3?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Wed, 18 Sep 2024 07:00:00 GMT",
+          "indexed_at": "Mon, 14 Sep 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -524,11 +524,11 @@
           "reference_only": true
         },
         {
-          "title": "2026社保大调整！六险一金正式上线，6月1日落地，家家户户都受益 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlM2NsTnk1Ykc2S2lvYzdyMUFhamxvT0RTcHh6V2lkU2ZmU1UtNlRyRElmT0ZqSGR4dEJ4VWQ1V3JOYTllWV9QQkx4Qk9vUUVrSkMtUlFR?oc=5",
+          "title": "2026唐山社保、公积金缴费基数 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Wed, 22 Apr 2026 07:00:00 GMT",
+          "indexed_at": "Thu, 13 Aug 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -536,11 +536,11 @@
           "reference_only": true
         },
         {
-          "title": "2026年社保缴费新基数 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Qy1pODhmYWhFS3IwaVZCM3JDbEVGQ1NGeEtLVi1OREUtUVU1WU9hUy1HZGZhdEhaMVhaZjlwbGFDX09kVFBNS0R6ckM2eE1lejVhOGFfYTh4UnBGcGticmxzdmFaQzZzb1hUQ1BRamplMURuQXc?oc=5",
+          "title": "我国已开通104项全国性跨地区社保服务 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WS2FISURNeEI3N3JhbjdlclVncmlRcDhuMzk1RTRZNklBaXNTdGxyOHhGQjhocVM5MGNqRU80TmgtZUNqaW5HckVqbTFwb3VoZ1F5Vmh3?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 13 Jan 2026 08:00:00 GMT",
+          "indexed_at": "Mon, 19 Oct 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -548,11 +548,23 @@
           "reference_only": true
         },
         {
-          "title": "益阳人民看过来 五险一金\"潜规则\"钱别白交了 - 红网",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUDBTWHhnUXBPYUtTRVUtME9vSHVuLTYtS2lhS2JkQk9uUkNSMzNmS2dEdmxib094NDh2U3dXM0hsOUJhTFIzUG54ZGFTUG9MMzF1UTZSYTF0RUFjZmxGSC1wWTJuV3dPNV9FaE8zZXNvV3dXd0stZWVB?oc=5",
+          "title": "养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 19 Jun 2023 03:12:15 GMT",
+          "indexed_at": "Fri, 06 Feb 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "企业女职工生育津贴将直发个人 - 北京市人民政府门户网站",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmcHh3cGhkZ2ItWVJDak0tU0JGdzlCc3dFa2ZhZERXQlpxMVpZYlg5azdxU2xwVk9YVzdFRWl0WmwxTzZreklkTnlDeGZobDVjZlJka0txWklsT05GX2NLYjI0UkZKYlIzV2dzc3NMVEVUSW4wNTY0clZwbjRqOTA?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sun, 04 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -560,7 +572,7 @@
           "reference_only": true
         }
       ],
-      "fallback_news_count": 5,
+      "fallback_news_count": 6,
       "image_candidates": [
         {
           "title": "File:Bulacan Public Employment Service Office 12.jpg",
@@ -647,7 +659,7 @@
           ]
         },
         "google_news_index": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
           "attempts": [
             {
@@ -657,8 +669,8 @@
             },
             {
               "query": "资治通鉴 帝王 决策 历史故事 公众号",
-              "status": "ok",
-              "count": 0
+              "status": "error",
+              "message": "HTTP Error 429: Too Many Requests"
             }
           ]
         },
@@ -684,30 +696,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 23 Oct 2026 07:46:35 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -720,11 +708,35 @@
           "reference_only": true
         },
         {
+          "title": "普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 23 Oct 2026 07:46:35 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "30岁后，建议多读读《资治通鉴》 - 三联生活周刊",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ejlyUnE4cE10MVUyVVpVMHhLa3RIMFJZZk9OTnN1ZDU4eXRoMk5FQjk4LXh5Z2cyQlhGYzVPV3k2X3dxYUtDTGZzcFFZeGVnd3YwZy02Sk9NSU5SSjJQc0M1dGhxYWlMODRfWExn?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "宋徽宗“南幸”与姚平仲劫寨 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WnVwSTZ1ZWh2Tk1fOWsxdGRtQm1fU0U1YWQ3cEp1aHZJOHVtSnR2am1GNDA5MUtYTFFKVUVIZXVxY3diNjh6YWJwd29NN3lGTUh1ZjFqaHVmTFBhMkZ0Vg?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 27 Jun 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -880,6 +892,18 @@
       "articles": [],
       "fallback_news_signals": [
         {
+          "title": "发钱了！3000多元已入账！湖北很多人已领到- 湖北日报新闻客户端 - 湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kUGsxRDdwRmNBMFhHbWJEWUVLODRKSVJ3Z0tjRFloU3FMOEdKcXFxRGEtWHFvdUdkdGtmLU1OU0NWUVlqOFJDUDVQQ3Nfd0RXTWd1SHpLODQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 27 Jan 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "育儿补贴制度详解来了（大健康观察） - 人民日报",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDE1YU16RHVDZjRleTVVUTI5T2xieU5kTXVoSlBfRmpoaVBMbVVyUFo1SUI5bUl6WnZnR3dtRVpMQ1ZiTHBCaGY5U2ZWVnpQYlpndTBEd21qd1pabmUwTGhITVZvU2xOemdFcllPbzAyM3I0RnlJREREZV9tTlRsemo3dGU?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -904,18 +928,6 @@
           "reference_only": true
         },
         {
-          "title": "荆门推出27条暖心举措，让生养孩子更有底气！ - 湖北日报传媒集团",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNzNHQUpmV1VZcG9XenNSYWsxM3dMV1pJWVJnd3dHNVNQWmVVa0pGelN4SDhLcER2NHBzd3dGN0V2aEgyMm5JNllPZGhLS2kzSHFDNmRCbk1mZjNpTVE?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 09 Dec 2025 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "生育补贴怎么补？“带娃难”如何缓解？各地持续探索完善→ - 华龙网",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTJjQVp3UFBoQzYtb1k0YWJaMHRuRlJZYm1iRkViM00wSElISFhmOGF6RUtDRHota3huYy1lYU5MRVdTcWFlTjE3VVVTYlhMNkFxdTVXR21oRFJ2YXprV3NaM0pFdDdYeUVYR1p0M3F2U2d6Q0EwYmd1V2JhUmdFWkc1ZnRaZV85THJRZDJOUWhmQQ?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -928,11 +940,11 @@
           "reference_only": true
         },
         {
-          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
+          "title": "荆门推出27条暖心举措，让生养孩子更有底气！ - 湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNzNHQUpmV1VZcG9XenNSYWsxM3dMV1pJWVJnd3dHNVNQWmVVa0pGelN4SDhLcER2NHBzd3dGN0V2aEgyMm5JNllPZGhLS2kzSHFDNmRCbk1mZjNpTVE?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
+          "indexed_at": "Tue, 09 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -940,11 +952,11 @@
           "reference_only": true
         },
         {
-          "title": "倡导积极婚育观 精准施策稳生育 - 人民日报",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5",
+          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 华龙网",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV9xampyQzJWa1BtU2pCaldObkhTbFJfQ3RnSDNWVWtMYWFYcFpIVGhpQlp0QzVTa1hSNUxQeUZXQ2tabTZMVTROcmx4SHRhS19tVFgzaUVfVkZKTjhwNWxRVGo0WHpkRG91MTFmOUx4VjBsbFdFQ1hzVV9ZdHd4S1EyLWJJUFJjV1NwOXdVdXpudw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

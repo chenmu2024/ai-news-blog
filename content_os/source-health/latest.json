@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T20:49:17.579037+08:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:23:15.444376+08:00",
   "profiles": {
     "qiezhi": {
       "sources": [
@@ -39,7 +39,7 @@
           "url": "https://github.blog/feed/",
           "status": "reachable",
           "http_status": 200,
-          "final_url": "https://github.blog/feed/",
+          "final_url": "https://blog.github.com/feed/",
           "content_type": "application/rss+xml",
           "role": "primary"
         },

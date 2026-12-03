@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:11:42.976383+08:00",
+  "generated_at": "2026-12-04T06:40:41.347464+08:00",
   "local_date": "2026-12-04",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -267,7 +267,7 @@
           ]
         },
         "google_news_index": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
           "attempts": [
             {
@@ -277,8 +277,8 @@
             },
             {
               "query": "AI创业 SaaS 独立开发者 真实案例 公众号",
-              "status": "ok",
-              "count": 0
+              "status": "error",
+              "message": "HTTP Error 429: Too Many Requests"
             }
           ]
         },
@@ -399,6 +399,16 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
+          "title": "File:Artificial Intelligence & AI & Machine Learning - 30212411048.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "creator": "https://www.vpnsrus.com/",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
           "title": "File:Artificial intelligence prompt completion by dalle mini.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Artificial_intelligence_prompt_completion_by_dalle_mini.jpg/960px-Artificial_intelligence_prompt_completion_by_dalle_mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
@@ -414,16 +424,6 @@
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_male_intelligence.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "BAUSCHRON",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Clickworker 3d-printed by Max Gruber.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Clickworker_3d-printed_by_Max_Gruber.jpg/960px-Clickworker_3d-printed_by_Max_Gruber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Clickworker_3d-printed_by_Max_Gruber.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0",
-          "creator": "Max Gruber",
           "rights_verified": false,
           "requires_manual_license_review": true,
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
@@ -575,16 +575,6 @@
       "fallback_news_count": 6,
       "image_candidates": [
         {
-          "title": "File:Bulacan Public Employment Service Office 02.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bulacan_Public_Employment_Service_Office_02.jpg/960px-Bulacan_Public_Employment_Service_Office_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_02.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "creator": "FBenjr123",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
           "title": "File:Bulacan Public Employment Service Office 11.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
@@ -595,9 +585,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 12.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_12.jpg",
+          "title": "File:Bulacan Public Employment Service Office 13.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bulacan_Public_Employment_Service_Office_13.jpg/960px-Bulacan_Public_Employment_Service_Office_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_13.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -618,6 +608,16 @@
           "title": "File:Bulacan Public Employment Service Office 17.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "creator": "FBenjr123",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
+          "title": "File:Bulacan Public Employment Service Office 18.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -1088,30 +1088,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "职场人婚育生活状态洞察：54.46%家庭开支为男女双方AA，近四成男性愿当全职爸爸 - 21财经",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3gxRTcydnp2cE1qT0JwdG52d2U4eGttOEpqVXpNZTgyTWpTUEZuRkxRbzZGTzVWdC1ja3BxNFZEbnZndWVEdUF0R3J4RlcyOUw5X2EzTTFyemM5RFRlRjJMTTlXLWgzNTFNQXRIbXB0VU93M2RmY25SdXRCaTVXbjBwQmNINTRJc0VGcDlB?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 07 Jan 2022 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "“男士优先”：中国女性面临的职场歧视和婚姻困局 - 纽约时报中文网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cmtoX0NBZ1VzOTZtVXMzTWxfa20yZm1YQVhGbHA3MzhZZmtKbHlPZFJ5QTlaOUZoRHRjUmUtM2NMM1MwenR1dFEySkRYOFZRUzUxUUo5WkRrNnNCUkV1NmNQdGhIV3hydGFrMWxZcTZQdjQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Wed, 17 Jul 2019 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "学者聚焦：新女性的家庭观 - 中国青年报",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VQjlFMFZoZlNPb0xITGs2VW8tcm4wSFBxNGp0YXZtQjVlczRvVENyY1ZnSmlXVXNyNEZPM1U3MElDanp3Wm9HblpmRmFNMk5Ydi1RTVRBa3Z4aVl6VG9POVk1VUFvWldwSTNrNDhXQkgxenh0dENoeGJn?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -1136,6 +1112,18 @@
           "reference_only": true
         },
         {
+          "title": "文化动态 - 中国网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zVEVkRGNRWjFKTHo2blUxX0FYb3BNUHZGVHN2bHltRXdyN0I4TXdZTFhqUzY4T0F6bEptVHp3OVJzSXlqLUxwc19pNnVoLUcxM1VFYjVMOG14UDBMbDdRODBISHBSQQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 23 Jun 2015 12:48:08 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "会里会外丨张晓兰：如果遭遇就业性别歧视，妇联会怎么帮你？ - 中国之声",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4TVdkQ2V2eG4zSHpSWXpoUFVmODF2bV9ObzRqMG5Ldy1sRl9zNzU4SVhvZFllRFhQdDA1cFpOYmsyTzg5QTF5MlJiRUNwYUNTTHcweVprcFpyNFp1R19VdTdPeDRESlVzMUtoNA?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -1148,11 +1136,23 @@
           "reference_only": true
         },
         {
-          "title": "结婚的女性，配说独立吗？上野千鹤子来信了 - 广州日报新花城",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUl0SXBENWlRSDRzdlJWcUNiTC05WnBXODhrb1dTa0Frd1h4cjRIQkE5RW9sUzNzWnp5cVQ5M2hyb3Zsa3VFcHoxcU9MT3RrLUJ2NFdkV2VCY0JrU0ZzWGtoazRKdm1RSVV0Z0xTdXNtWXMzZHNiMDNHazY1TG03aHdNdmJxOW5kNEE?oc=5",
+          "title": "书评丨女性探索事业与家庭双赢之历程 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3pwVDVnb2hDdmJ5SmxOQUYxREpSdEttc1pVUFk2ODA2dU1vUzRRUi1zRmxRcHlOSmtORnJiRlBXd05hbnhYczN3ZmJTcXk4R3dxWlZvZWVtcGpMMkVrTF9DMVpJWjRJMm9EcWdMeUJONGFBZE1zWFF1ZmFPaUViMFBlUQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 08 Jan 2024 08:00:00 GMT",
+          "indexed_at": "Sat, 04 Nov 2023 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "哈佛大学教授：女性真的能实现事业与家庭“双丰收”吗？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wSzJ0R0lNYjRxcHVlOTkyb3RLTjA4SVhCWklxN3ZoTWZRaW9fVloxWDMwb09jN3huT3MzQVhRWUNCQ0J4WW1GbThQT3RDQQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Mon, 07 Aug 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

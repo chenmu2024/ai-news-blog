@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:18:57.827854+08:00",
+  "generated_at": "2026-12-04T19:36:20.271597+08:00",
   "local_date": "2026-12-04",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -91,13 +91,13 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "ok",
-          "count": 5,
+          "count": 6,
           "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "public_rankings": {
@@ -113,6 +113,30 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Tue, 14 Apr 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "学廉知纪明底线，知行合一赴基层——中国清洁发展机制基金管理中心组织青年开展廉洁教育与基层工作方法专题学习活动 - 中国清洁发展机制基金",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xSWdLYXVXczFuMVdQc19SN2NtRFozMklqa29QZ2JGOXNmUV9qeUVPQUJTeXNZazV1MWo4MDVVdmE4MGlITjJ5YQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 11 Sep 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "[主题教育]分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 06 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -144,23 +168,11 @@
           "reference_only": true
         },
         {
-          "title": "人民周刊 - 人民日报",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83U0hBZ2FsQ2ZNb1Q1RERnMGRZTlRId1JsOW5jbnJBM0lCZ25jNXlURVdGb0lSTzMyZ3RqOGU0T29JZk5sTkRLZENJWnJIRDhaZjZTX21yYk8xeTlRQlpLZGJzUmNxenV6TV9aSDMzTkY1eTR4OUI4?oc=5",
+          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 20 Jun 2023 06:04:26 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "马克思主义学院举办学习贯彻习近平新时代中国特色社会主义思想主题教育第二期读书班暨党总支理论中心组专题学习 - 对外经济贸易大学新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNXYxa3hKUnFFOVBkbVJtWHBTaDQ2V05XUHFTSVZEZEpsNzE5alQwTFFPQmFfTkZ2b2d5SkgxcEpBQ0NfYkFiN2Mybmp6TVIzdmpKUG1xaVpORXhC?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 09 May 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -168,7 +180,7 @@
           "reference_only": true
         }
       ],
-      "fallback_news_count": 5,
+      "fallback_news_count": 6,
       "image_candidates": [
         {
           "title": "File:BritNatural History Museum2.jpg",
@@ -275,9 +287,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
-          "note": "Non-WeChat news clues only; facts require primary verification."
+          "message": "not well-formed (invalid token): line 1, column 41"
         },
         "general_news_fallback": {
           "status": "ok",
@@ -297,6 +309,18 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Fri, 14 Aug 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "36氪研究院:《2026年中国AI Agent行业发展研究报告｜投资分析》 - 发现报告",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGw1TjJocmhJSkQxUGFma2NBMHc1dTJxSEFSclZQd0Q0ZGcwMmF1b2Y5Vzh5ZHV0VUg3em9iTlI2MEY3OXdGZ19zQThfNXBR?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 26 Sep 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -345,18 +369,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Sun, 22 Mar 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "Y Combinator：垂直领域AI Agent的市场规模将是SaaS的十倍 - 华尔街见闻",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xenlfTXNpN19oRE9zbV9LMHhkUkVHQkhpeUZtemlnQV80Y05OOUlXOVo0NVcxbkNlaWtYWDhfNFhKRlBpZkFFcWZqRTFpeTllQlF3?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Sat, 23 Nov 2024 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -471,9 +483,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
-          "note": "Non-WeChat news clues only; facts require primary verification."
+          "message": "not well-formed (invalid token): line 1, column 41"
         },
         "general_news_fallback": {
           "status": "ok",
@@ -551,6 +563,16 @@
       "fallback_news_count": 5,
       "image_candidates": [
         {
+          "title": "File:Bulacan Public Employment Service Office 03.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bulacan_Public_Employment_Service_Office_03.jpg/960px-Bulacan_Public_Employment_Service_Office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_03.jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "creator": "FBenjr123",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
           "title": "File:Bulacan Public Employment Service Office 12.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_12.jpg",
@@ -584,16 +606,6 @@
           "title": "File:Bulacan Public Employment Service Office 17.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "creator": "FBenjr123",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Bulacan Public Employment Service Office 18.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -868,6 +880,18 @@
       "articles": [],
       "fallback_news_signals": [
         {
+          "title": "发钱了！3000多元已入账！湖北很多人已领到- 湖北日报新闻客户端 - 湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kUGsxRDdwRmNBMFhHbWJEWUVLODRKSVJ3Z0tjRFloU3FMOEdKcXFxRGEtWHFvdUdkdGtmLU1OU0NWUVlqOFJDUDVQQ3Nfd0RXTWd1SHpLODQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 27 Jan 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "育儿补贴制度详解来了（大健康观察） - 人民日报",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDE1YU16RHVDZjRleTVVUTI5T2xieU5kTXVoSlBfRmpoaVBMbVVyUFo1SUI5bUl6WnZnR3dtRVpMQ1ZiTHBCaGY5U2ZWVnpQYlpndTBEd21qd1pabmUwTGhITVZvU2xOemdFcllPbzAyM3I0RnlJREREZV9tTlRsemo3dGU?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -892,18 +916,6 @@
           "reference_only": true
         },
         {
-          "title": "荆门推出27条暖心举措，让生养孩子更有底气！ - 湖北日报传媒集团",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNzNHQUpmV1VZcG9XenNSYWsxM3dMV1pJWVJnd3dHNVNQWmVVa0pGelN4SDhLcER2NHBzd3dGN0V2aEgyMm5JNllPZGhLS2kzSHFDNmRCbk1mZjNpTVE?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 09 Dec 2025 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "生育补贴怎么补？“带娃难”如何缓解？各地持续探索完善→ - 华龙网",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTJjQVp3UFBoQzYtb1k0YWJaMHRuRlJZYm1iRkViM00wSElISFhmOGF6RUtDRHota3huYy1lYU5MRVdTcWFlTjE3VVVTYlhMNkFxdTVXR21oRFJ2YXprV3NaM0pFdDdYeUVYR1p0M3F2U2d6Q0EwYmd1V2JhUmdFWkc1ZnRaZV85THJRZDJOUWhmQQ?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -916,11 +928,11 @@
           "reference_only": true
         },
         {
-          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
+          "title": "跟着“十五五”规划建议找机遇②｜生娃“零”负担，国家来兜底 - 中国江苏网",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Q0TXNmLWp1Nzg3ckZEdmQ3YVRRcHpiamV6NFQ4bzIwa1JaRE5ObllXY2NxcEt5M3RJTE5IZWpxWGx0Zk9YM3hBVzJEamVaU081X0NZTzRUbUZvSWV0SElNZ3FBMDgyMmM3MVQ5ZFhDN0hyVmp1Z3V2VGtXMDQ0RGJzT01lX1Eyb1Jr?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
+          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -928,11 +940,11 @@
           "reference_only": true
         },
         {
-          "title": "发钱了！3000多元已入账！湖北很多人已领到- 湖北日报新闻客户端 - 湖北日报传媒集团",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kUGsxRDdwRmNBMFhHbWJEWUVLODRKSVJ3Z0tjRFloU3FMOEdKcXFxRGEtWHFvdUdkdGtmLU1OU0NWUVlqOFJDUDVQQ3Nfd0RXTWd1SHpLODQ?oc=5",
+          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 27 Jan 2026 08:00:00 GMT",
+          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -1047,9 +1059,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
-          "note": "Non-WeChat news clues only; facts require primary verification."
+          "message": "not well-formed (invalid token): line 1, column 41"
         },
         "general_news_fallback": {
           "status": "ok",

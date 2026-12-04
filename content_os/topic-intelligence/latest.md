@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-04T06:40:41.347464+08:00
+生成时间：2026-12-04T18:59:46.056050+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -34,11 +34,11 @@ Third-party ranking claims still require original article verification.
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [Agent的坠落，只用了一个夏天 - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQWm5UemVuckNBOEhWR1FIZ08zcHM4VkVjSEZXNXpHWUIzc05Ha1E4NkFsV2Y0dXBQTWRfRGNOc0ZibW03VVVFdld5SXdKQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [36氪研究院:《2026年中国AI Agent行业发展研究报告｜投资分析》 - 发现报告](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGw1TjJocmhJSkQxUGFma2NBMHc1dTJxSEFSclZQd0Q0ZGcwMmF1b2Y5Vzh5ZHV0VUg3em9iTlI2MEY3OXdGZ19zQThfNXBR?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [Anthropic出手，一批Agent创业公司死去 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aUWxWU3hIa2RRSjB5T0pGZUdFSjdsMjNLMURTZ3dsd1R0MkdSdnotcjRoYXcyXy1OZG1Lck9oaDdpcXFpZ2hlVw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [18 岁创业者用 OpenClaw 管 16 个 AI Agent，一个人的 Agent 公司怎么运转 - InfoQ 中文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNEE5Y28tbXgtZGxHdTlha2FNcW1YMkVNQzZodEpMWk9QV0tRbG84N0VReTV4OHJja24xNW9qaG9ZY3VzSENlUlVmZWpkbHFWakdlSEVOeU1yRWNpMEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [十年SaaS创业，一夜被AI Agent清零 - 雪球](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WGpZLWVwMU9hRE02cXlIME8xOVFaMlAyUXZKRzBvRFdLUHo0bUdFV1NpZXdoenNJUEdCNlB2NFIyVDlYcDR1RzdQcWpfOWVm?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [AI Agent时代下SaaS行业的要素稀缺性转移与数据资产价值重估 - 虎嗅](https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Sk9PeW56emRWaW5NbDZQU0p3amwwZWxhZC1ROE1jbVhBZWw1cVpndzB0Rk1heVZZTlBHWXNrRTN2a3FkZ1BnNXdGQVdTbTNFNERnQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [Y Combinator：垂直领域AI Agent的市场规模将是SaaS的十倍 - 华尔街见闻](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xenlfTXNpN19oRE9zbV9LMHhkUkVHQkhpeUZtemlnQV80Y05OOUlXOVo0NVcxbkNlaWtYWDhfNFhKRlBpZkFFcWZqRTFpeTllQlF3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [大厂竞逐Agent：新一轮AI话语权争夺战 - 21财经](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTJPMU5oTDdFbXJmbGh2aDJmZjFCb1VyZDhGdEpiSXJMQ3I1QUc2SXREeTVBdzdGVHZTRC15OFdFTWtnN2NZdFY0c1NMb3lUbjhrUnNmbUVhU0FkdG85ZzlwYkVDLXRNOVdxYWQ5VWFjNmFuXzN1ZXozM01ZNDhjQW9jWVdFcDVJSUlWZW9vOA?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 
@@ -52,11 +52,10 @@ Third-party ranking claims still require original article verification.
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [2026深圳灵活就业社保+公积金全指南｜基数、比例、每月交多少钱 - Sohu](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mcllScGVqR3J3cGg1WHBTQmVDdTRMX3I5SllQbEVmbDUwVkNIUlY1OXpVM285LVJSRG1ud3Z0a1lQUjl3R3pSa0hoWTlIR2d3TFJv?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [2026年上海社保新政解读：养老金、公积金、生育保险、高温津贴！ - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdDBma2ZHaGx6bU9idk55UmFpWE9pMnFwZXBDLVZXZHhOTnNuT012bkY3WUo5MC1QQjlxRHRhY0d6VnRqSkhPRnRrSHBjYkNYdW5yX3B3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [2026唐山社保、公积金缴费基数 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [我国已开通104项全国性跨地区社保服务 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WS2FISURNeEI3N3JhbjdlclVncmlRcDhuMzk1RTRZNklBaXNTdGxyOHhGQjhocVM5MGNqRU80TmgtZUNqaW5HckVqbTFwb3VoZ1F5Vmh3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府](https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [企业女职工生育津贴将直发个人 - 北京市人民政府门户网站](https://news.google.com/rss/articles/CBMif0FVX3lxTFBmcHh3cGhkZ2ItWVJDak0tU0JGdzlCc3dFa2ZhZERXQlpxMVpZYlg5azdxU2xwVk9YVzdFRWl0WmwxTzZreklkTnlDeGZobDVjZlJka0txWklsT05GX2NLYjI0UkZKYlIzV2dzc3NMVEVUSW4wNTY0clZwbjRqOTA?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [时刻帮丨社保断了有什么影响？怎么补缴？ - 红网](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bGpnQXR0OGRJUEUxVkpzbzVmX1J4MG9GMElaRkZ2VDdUSnd5TUpReXBnMDdfRnZNS3ZyamVueTRWQ0diUWRpMzJiV1pNT1JwSzc1TzJxb2J4RTVtSTRleXBR?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [2026社保大调整！六险一金正式上线，6月1日落地，家家户户都受益 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlM2NsTnk1Ykc2S2lvYzdyMUFhamxvT0RTcHh6V2lkU2ZmU1UtNlRyRElmT0ZqSGR4dEJ4VWQ1V3JOYTllWV9QQkx4Qk9vUUVrSkMtUlFR?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [2026年社保缴费新基数 - 新浪财经](https://news.google.com/rss/articles/CBMidkFVX3lxTE03Qy1pODhmYWhFS3IwaVZCM3JDbEVGQ1NGeEtLVi1OREUtUVU1WU9hUy1HZGZhdEhaMVhaZjlwbGFDX09kVFBNS0R6ckM2eE1lejVhOGFfYTh4UnBGcGticmxzdmFaQzZzb1hUQ1BRamplMURuQXc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [益阳人民看过来 五险一金"潜规则"钱别白交了 - 红网](https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUDBTWHhnUXBPYUtTRVUtME9vSHVuLTYtS2lhS2JkQk9uUkNSMzNmS2dEdmxib094NDh2U3dXM0hsOUJhTFIzUG54ZGFTUG9MMzF1UTZSYTF0RUFjZmxGSC1wWTJuV3dPNV9FaE8zZXNvV3dXd0stZWVB?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 
@@ -71,10 +70,10 @@ Third-party ranking claims still require original article verification.
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [30岁后，建议多读读《资治通鉴》 - 三联生活周刊](https://news.google.com/rss/articles/CBMibkFVX3lxTE50ejlyUnE4cE10MVUyVVpVMHhLa3RIMFJZZk9OTnN1ZDU4eXRoMk5FQjk4LXh5Z2cyQlhGYzVPV3k2X3dxYUtDTGZzcFFZeGVnd3YwZy02Sk9NSU5SSjJQc0M1dGhxYWlMODRfWExn?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [为什么成功人士都爱读历史？清华大学历史系教授张国刚读书日谈读书 - 新浪财经](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMmhBNUV6czJoYkFCbDROMjlBV2xCZFZTMEZzX0dXLU1JaWR2MkJmZm5obUlzZEFLN3Fhd1I2SWRESXd0U2VVM2VNeEZjdUE0TFJpbHU0N2tlaHdEWEdmb0JHWnBKTHhUTWY5dHhXUm1CS1gwRF9qRg?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [25秒售空2万口，一条视频捧红“传家锅” - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [黄宽重 | 从活的制度史迈向新的政治史——综论宋代政治史研究趋向 - 三联生活周刊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSWFVazVUN3h2aXB4OUoyLTlnSW50WWdmcXpscjRXN0hPeFpVNjVNbDVxSHF4UllVUTJ4ekhmd2pZMXV5VGx5RndGQWhKNmtvTEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [“洗白”纣王妲己？《隐秘的细节》总导演：给帝王写的历史早过时了 - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bi16OXlEdkYySnJ5U1BlYWpoMWlYZzBPcGYxY2MzTjczb0cyTVpMNjgxRGJ1T2lJNUN3b2JXeVlieG9xU1E5V3VyRmhiM0JsTjlsRGFJeHJ0WHUtUmdUYTNwY1pkZw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [25秒售空2万口，一条视频捧红“传家锅” - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [《镖人》第一季8.8分收官，对话原作者许先哲，解读历史与想象 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMGlVcm1LN1l3a2lGVTVPVURnMEg1VzNNOGxWcDhfRG1lWXZJTHhDWHZlR2pUWGxOSUM0WU9GekhPdjZMMzhMdUJaU3VEM1VFWEFFbXRn?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 
@@ -105,12 +104,12 @@ Third-party ranking claims still require original article verification.
 - 未获取有效公开样本；不代表该类别没有热门文章。
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
-- [学者聚焦：新女性的家庭观 - 中国青年报](https://news.google.com/rss/articles/CBMiekFVX3lxTE9VQjlFMFZoZlNPb0xITGs2VW8tcm4wSFBxNGp0YXZtQjVlczRvVENyY1ZnSmlXVXNyNEZPM1U3MElDanp3Wm9HblpmRmFNMk5Ydi1RTVRBa3Z4aVl6VG9POVk1VUFvWldwSTNrNDhXQkgxenh0dENoeGJn?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [职场人婚育生活状态洞察：54.46%家庭开支为男女双方AA，近四成男性愿当全职爸爸 - 21财经](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3gxRTcydnp2cE1qT0JwdG52d2U4eGttOEpqVXpNZTgyTWpTUEZuRkxRbzZGTzVWdC1ja3BxNFZEbnZndWVEdUF0R3J4RlcyOUw5X2EzTTFyemM5RFRlRjJMTTlXLWgzNTFNQXRIbXB0VU93M2RmY25SdXRCaTVXbjBwQmNINTRJc0VGcDlB?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [马景涛前妻吴佳尼分享婚姻感悟，直言不后悔结婚，最后悔的是放弃工作 - 新浪网](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGUtM0JvSEoza2FXS1B6ZFNvQkIyTFh6SlQzV2N1Y1ZhM2p5cXdaTzB6RGVGbzZxZEVtRVZzOWJoWjNtSVFJWTU5Q0EwMUVpcC1ZVDRsQ3YzeTRmVVdFb19icV91QmZfSFpuZERPejJVakY1eTF6aHFDWW9JMk5DY0lNdl9JR1VKWkpmQVY2a3hWTGZsLWNRZEhwQzNBcVBVQ29Mdw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [《美人余》杀青：直击女性真实困境 共鸣当代“破局”心声 - 潮新闻客户端](https://news.google.com/rss/articles/CBMic0FVX3lxTE5ScjFWcnJJWS1ucG1qd2hwcFdGWGVROXdtMlF2U2tTTkNTQ0xhYmhLcVEzeVc0UDVieFBhMWdnQ3JSbXhNRWE4bXZJTHcySjlxejBwYWNLVnJiQWNJRDc3UDEyUi1iVUI2WjV5UmdyeElYRG8?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [“男士优先”：中国女性面临的职场歧视和婚姻困局 - 纽约时报中文网](https://news.google.com/rss/articles/CBMic0FVX3lxTE13cmtoX0NBZ1VzOTZtVXMzTWxfa20yZm1YQVhGbHA3MzhZZmtKbHlPZFJ5QTlaOUZoRHRjUmUtM2NMM1MwenR1dFEySkRYOFZRUzUxUUo5WkRrNnNCUkV1NmNQdGhIV3hydGFrMWxZcTZQdjQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [生育成本、职场歧视、婚姻恐惧：为何越来越多中国女性不想要孩子 - BBC](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMHNnakJYSjFCTzg1dDkyUEhrMVZmb1hLMFhSamlLaFZidzYtdkNXX0pHNnN1QW1CcWNGSERwUVdxUVExaUw3T2kwWVdnNlBSRnVvc01YUl9GeUIxZzhZeGRudXpGUdIBa0FVX3lxTE51RVo4QjJZclI5SlFHa29nOVRYSlM1OEJ3NlZlTnl4bGhoNWNnaG5CaTZqNDFaWjRIemNSQzgwQWlFYjQzZzlpSTJ4V2xrdGdXcFh0SWZoc1BzdFdLM25qWnhVNmhMTXRYdlRv?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [文化动态 - 中国网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zVEVkRGNRWjFKTHo2blUxX0FYb3BNUHZGVHN2bHltRXdyN0I4TXdZTFhqUzY4T0F6bEptVHp3OVJzSXlqLUxwc19pNnVoLUcxM1VFYjVMOG14UDBMbDdRODBISHBSQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [会里会外丨张晓兰：如果遭遇就业性别歧视，妇联会怎么帮你？ - 中国之声](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4TVdkQ2V2eG4zSHpSWXpoUFVmODF2bV9ObzRqMG5Ldy1sRl9zNzU4SVhvZFllRFhQdDA1cFpOYmsyTzg5QTF5MlJiRUNwYUNTTHcweVprcFpyNFp1R19VdTdPeDRESlVzMUtoNA?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [书评丨女性探索事业与家庭双赢之历程 - 21财经](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3pwVDVnb2hDdmJ5SmxOQUYxREpSdEttc1pVUFk2ODA2dU1vUzRRUi1zRmxRcHlOSmtORnJiRlBXd05hbnhYczN3ZmJTcXk4R3dxWlZvZWVtcGpMMkVrTF9DMVpJWjRJMm9EcWdMeUJONGFBZE1zWFF1ZmFPaUViMFBlUQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [哈佛大学教授：女性真的能实现事业与家庭“双丰收”吗？ - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wSzJ0R0lNYjRxcHVlOTkyb3RLTjA4SVhCWklxN3ZoTWZRaW9fVloxWDMwb09jN3huT3MzQVhRWUNCQ0J4WW1GbThQT3RDQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 

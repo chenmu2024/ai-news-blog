@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:34:54.119769+08:00",
+  "generated_at": "2026-12-05T11:53:17.368192+08:00",
   "local_date": "2026-12-05",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -91,9 +91,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "ok",
@@ -287,9 +287,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "ok",
@@ -483,9 +483,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "ok",
@@ -1071,9 +1071,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "ok",
@@ -1267,9 +1267,9 @@
           "count": 3
         },
         "bing_news_fallback": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
-          "message": "not well-formed (invalid token): line 1, column 41"
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
           "status": "empty",

@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-06T11:10:00.420165+08:00
+生成时间：2026-12-06T11:33:37.420142+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -16,11 +16,11 @@ Third-party ranking claims still require original article verification.
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [校党委理论学习中心组和校领导班子读书班开展调研学习 - 北航新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdURzaUF5N1FuUXViUXRDTlhYUnB3a2pBUFpybjU0NWhtQ1hQM0h5UUw3UXBGdk5YM2MxYUt0MTZtdk9qbktSd1VFZ0h3d2xfdm54cHNsSQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [教学科研党委青年干部专题读书班开班 - 华北电力大学](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [大后勤管理部门以高质量读书学习和调查研究推动主题教育走深走实 - 中山大学SUN YAT-SEN UNIVERSITY](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laVdJUkc0bzNpWS1sZnhLa1pCYWxnYWhNU1ZkTXZvWTMwSTdqZTNFUkJ2Nmo0bTVoTVRGdm9WV1BQS3BDd2lxRmJDUkNxZVdnTXJDNGYtQTdqWTdQOTVj?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [[主题教育分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [科技部直属机关党委党支部组织召开主题教育读书班第三次专题报告会 - 中华人民共和国科学技术部](https://news.google.com/rss/articles/CBMidkFVX3lxTFBuV2lLMnY4dFh6bHkxQWUzdkxNQ1MzZWlGT1RVMjVRbmpKVVhoRVFLQmg2OTFqRmxmcU5Ma0czM0I1b0tZeWprdURHSWhDaExpVUF0bUpobDN2S0lIX1M5U3pEeC0zUlhfQzVKSk5GSExLSWdtMnc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [深学细照笃行，让主题教育在清华“落地生花”! - 清华大学](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 
@@ -54,9 +54,9 @@ Third-party ranking claims still require original article verification.
 - [2026深圳灵活就业社保+公积金全指南｜基数、比例、每月交多少钱 - Sohu](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mcllScGVqR3J3cGg1WHBTQmVDdTRMX3I5SllQbEVmbDUwVkNIUlY1OXpVM285LVJSRG1ud3Z0a1lQUjl3R3pSa0hoWTlIR2d3TFJv?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [2026年上海社保新政解读：养老金、公积金、生育保险、高温津贴！ - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdDBma2ZHaGx6bU9idk55UmFpWE9pMnFwZXBDLVZXZHhOTnNuT012bkY3WUo5MC1QQjlxRHRhY0d6VnRqSkhPRnRrSHBjYkNYdW5yX3B3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [2026唐山社保、公积金缴费基数 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [我国已开通104项全国性跨地区社保服务 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WS2FISURNeEI3N3JhbjdlclVncmlRcDhuMzk1RTRZNklBaXNTdGxyOHhGQjhocVM5MGNqRU80TmgtZUNqaW5HckVqbTFwb3VoZ1F5Vmh3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府](https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [企业女职工生育津贴将直发个人 - 北京市人民政府门户网站](https://news.google.com/rss/articles/CBMif0FVX3lxTFBmcHh3cGhkZ2ItWVJDak0tU0JGdzlCc3dFa2ZhZERXQlpxMVpZYlg5azdxU2xwVk9YVzdFRWl0WmwxTzZreklkTnlDeGZobDVjZlJka0txWklsT05GX2NLYjI0UkZKYlIzV2dzc3NMVEVUSW4wNTY0clZwbjRqOTA?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [广州怎么办理退休？线上线下完整实操步骤，街坊少跑冤枉路 - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HazQ0NkE4ZFBjSFpnaXZkWHU2eDZpOUhDeUJneFZITzkzQ0ZieHMtZFdjV2xBdk9zbmExTzNta2hlMEVHUWVwWE9LTFBzTlB4MzhJWTFB?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 
@@ -91,8 +91,8 @@ Third-party ranking claims still require original article verification.
 - [育儿补贴制度详解来了（大健康观察） - 人民日报](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDE1YU16RHVDZjRleTVVUTI5T2xieU5kTXVoSlBfRmpoaVBMbVVyUFo1SUI5bUl6WnZnR3dtRVpMQ1ZiTHBCaGY5U2ZWVnpQYlpndTBEd21qd1pabmUwTGhITVZvU2xOemdFcllPbzAyM3I0RnlJREREZV9tTlRsemo3dGU?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [科学与健康丨全方位支持 降低生育养育教育成本 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTE44a2FJU29FVEo5NlJVbUZhN0dxR2p2bmpOWDRJWGRFOGVKM0pJdk9xQkR4Z3h3SjVDR2hJNjJBNm50emU0cDJwb0VnLWFYT0xCM3pfSjY3T3NHZ2tJNEhoOVZmODkyaVduZmxMQmFFUG5jTkp2akx5TEMwdlJuNU0?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [生育补贴怎么补？“带娃难”如何缓解？各地持续探索完善→ - 华龙网](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTJjQVp3UFBoQzYtb1k0YWJaMHRuRlJZYm1iRkViM00wSElISFhmOGF6RUtDRHota3huYy1lYU5MRVdTcWFlTjE3VVVTYlhMNkFxdTVXR21oRFJ2YXprV3NaM0pFdDdYeUVYR1p0M3F2U2d6Q0EwYmd1V2JhUmdFWkc1ZnRaZV85THJRZDJOUWhmQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [跟着“十五五”规划建议找机遇②｜生娃“零”负担，国家来兜底 - 中国江苏网](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Q0TXNmLWp1Nzg3ckZEdmQ3YVRRcHpiamV6NFQ4bzIwa1JaRE5ObllXY2NxcEt5M3RJTE5IZWpxWGx0Zk9YM3hBVzJEamVaU081X0NZTzRUbUZvSWV0SElNZ3FBMDgyMmM3MVQ5ZFhDN0hyVmp1Z3V2VGtXMDQ0RGJzT01lX1Eyb1Jr?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线](https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [倡导积极婚育观 精准施策稳生育 - 人民日报](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [荆门推出27条暖心举措，让生养孩子更有底气！ - 湖北日报传媒集团](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNzNHQUpmV1VZcG9XenNSYWsxM3dMV1pJWVJnd3dHNVNQWmVVa0pGelN4SDhLcER2NHBzd3dGN0V2aEgyMm5JNllPZGhLS2kzSHFDNmRCbk1mZjNpTVE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 

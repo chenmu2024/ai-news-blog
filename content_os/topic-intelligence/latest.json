@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:10:00.420165+08:00",
+  "generated_at": "2026-12-06T11:33:37.420142+08:00",
   "local_date": "2026-12-06",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -120,18 +120,6 @@
           "reference_only": true
         },
         {
-          "title": "教学科研党委青年干部专题读书班开班 - 华北电力大学",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "大后勤管理部门以高质量读书学习和调查研究推动主题教育走深走实 - 中山大学SUN YAT-SEN UNIVERSITY",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laVdJUkc0bzNpWS1sZnhLa1pCYWxnYWhNU1ZkTXZvWTMwSTdqZTNFUkJ2Nmo0bTVoTVRGdm9WV1BQS3BDd2lxRmJDUkNxZVdnTXJDNGYtQTdqWTdQOTVj?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -173,6 +161,18 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -536,18 +536,6 @@
           "reference_only": true
         },
         {
-          "title": "我国已开通104项全国性跨地区社保服务 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WS2FISURNeEI3N3JhbjdlclVncmlRcDhuMzk1RTRZNklBaXNTdGxyOHhGQjhocVM5MGNqRU80TmgtZUNqaW5HckVqbTFwb3VoZ1F5Vmh3?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Mon, 19 Oct 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -570,10 +558,32 @@
           "heat_verified": false,
           "verification": "general news discovery only; not a WeChat article or independently verified popularity",
           "reference_only": true
+        },
+        {
+          "title": "广州怎么办理退休？线上线下完整实操步骤，街坊少跑冤枉路 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HazQ0NkE4ZFBjSFpnaXZkWHU2eDZpOUhDeUJneFZITzkzQ0ZieHMtZFdjV2xBdk9zbmExTzNta2hlMEVHUWVwWE9LTFBzTlB4MzhJWTFB?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 01 Aug 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
         }
       ],
       "fallback_news_count": 6,
       "image_candidates": [
+        {
+          "title": "File:Bulacan Public Employment Service Office 11.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "creator": "FBenjr123",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
         {
           "title": "File:Bulacan Public Employment Service Office 12.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -608,16 +618,6 @@
           "title": "File:Bulacan Public Employment Service Office 17.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "creator": "FBenjr123",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Bulacan Public Employment Service Office 18.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -940,11 +940,11 @@
           "reference_only": true
         },
         {
-          "title": "跟着“十五五”规划建议找机遇②｜生娃“零”负担，国家来兜底 - 中国江苏网",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Q0TXNmLWp1Nzg3ckZEdmQ3YVRRcHpiamV6NFQ4bzIwa1JaRE5ObllXY2NxcEt5M3RJTE5IZWpxWGx0Zk9YM3hBVzJEamVaU081X0NZTzRUbUZvSWV0SElNZ3FBMDgyMmM3MVQ5ZFhDN0hyVmp1Z3V2VGtXMDQ0RGJzT01lX1Eyb1Jr?oc=5",
+          "title": "倡导积极婚育观 精准施策稳生育 - 人民日报",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
+          "indexed_at": "Mon, 05 Jan 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -952,11 +952,11 @@
           "reference_only": true
         },
         {
-          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
+          "title": "荆门推出27条暖心举措，让生养孩子更有底气！ - 湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNzNHQUpmV1VZcG9XenNSYWsxM3dMV1pJWVJnd3dHNVNQWmVVa0pGelN4SDhLcER2NHBzd3dGN0V2aEgyMm5JNllPZGhLS2kzSHFDNmRCbk1mZjNpTVE?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
+          "indexed_at": "Tue, 09 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

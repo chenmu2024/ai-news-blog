@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T11:34:02.881085+08:00",
+  "generated_at": "2026-12-06T12:08:00.460062+08:00",
   "profiles": {
     "qiezhi": {
       "sources": [
@@ -107,10 +107,9 @@
         },
         {
           "url": "https://www.nhsa.gov.cn/",
-          "status": "reachable",
-          "http_status": 200,
-          "final_url": "https://www.nhsa.gov.cn/",
-          "content_type": "text/html",
+          "status": "unreachable",
+          "http_status": null,
+          "error": "<urlopen error timed out>",
           "role": "primary"
         },
         {
@@ -198,10 +197,9 @@
         },
         {
           "url": "https://www.nhsa.gov.cn/",
-          "status": "reachable",
-          "http_status": 200,
-          "final_url": "https://www.nhsa.gov.cn/",
-          "content_type": "text/html",
+          "status": "unreachable",
+          "http_status": null,
+          "error": "<urlopen error timed out>",
           "role": "primary"
         },
         {

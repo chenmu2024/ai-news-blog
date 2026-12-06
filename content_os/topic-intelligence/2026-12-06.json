@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:33:37.420142+08:00",
+  "generated_at": "2026-12-06T12:07:38.957051+08:00",
   "local_date": "2026-12-06",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -91,9 +91,9 @@
           "count": 5
         },
         "bing_news_fallback": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
-          "note": "Non-WeChat news clues only; facts require primary verification."
+          "message": "not well-formed (invalid token): line 1, column 41"
         },
         "general_news_fallback": {
           "status": "ok",
@@ -113,6 +113,18 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Tue, 14 Apr 2026 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "教学科研党委青年干部专题读书班开班 - 华北电力大学",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 06 Nov 2026 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -161,18 +173,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -605,9 +605,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 15.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bulacan_Public_Employment_Service_Office_15.jpg/960px-Bulacan_Public_Employment_Service_Office_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_15.jpg",
+          "title": "File:Bulacan Public Employment Service Office 17.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -615,9 +615,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 17.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
+          "title": "File:Bulacan Public Employment Service Office 18.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -1267,9 +1267,9 @@
           "count": 3
         },
         "bing_news_fallback": {
-          "status": "empty",
+          "status": "error",
           "count": 0,
-          "note": "Non-WeChat news clues only; facts require primary verification."
+          "message": "not well-formed (invalid token): line 1, column 41"
         },
         "general_news_fallback": {
           "status": "empty",

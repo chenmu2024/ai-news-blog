@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-06T11:33:37.420142+08:00
+生成时间：2026-12-06T12:07:38.957051+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -16,11 +16,11 @@ Third-party ranking claims still require original article verification.
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [校党委理论学习中心组和校领导班子读书班开展调研学习 - 北航新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdURzaUF5N1FuUXViUXRDTlhYUnB3a2pBUFpybjU0NWhtQ1hQM0h5UUw3UXBGdk5YM2MxYUt0MTZtdk9qbktSd1VFZ0h3d2xfdm54cHNsSQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [教学科研党委青年干部专题读书班开班 - 华北电力大学](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [大后勤管理部门以高质量读书学习和调查研究推动主题教育走深走实 - 中山大学SUN YAT-SEN UNIVERSITY](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laVdJUkc0bzNpWS1sZnhLa1pCYWxnYWhNU1ZkTXZvWTMwSTdqZTNFUkJ2Nmo0bTVoTVRGdm9WV1BQS3BDd2lxRmJDUkNxZVdnTXJDNGYtQTdqWTdQOTVj?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [[主题教育分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [科技部直属机关党委党支部组织召开主题教育读书班第三次专题报告会 - 中华人民共和国科学技术部](https://news.google.com/rss/articles/CBMidkFVX3lxTFBuV2lLMnY4dFh6bHkxQWUzdkxNQ1MzZWlGT1RVMjVRbmpKVVhoRVFLQmg2OTFqRmxmcU5Ma0czM0I1b0tZeWprdURHSWhDaExpVUF0bUpobDN2S0lIX1M5U3pEeC0zUlhfQzVKSk5GSExLSWdtMnc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [深学细照笃行，让主题教育在清华“落地生花”! - 清华大学](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
 

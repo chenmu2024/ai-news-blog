@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:20:58.611229+08:00",
+  "generated_at": "2026-12-07T11:50:21.718367+08:00",
   "local_date": "2026-12-07",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -855,7 +855,7 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
@@ -865,8 +865,8 @@
             },
             {
               "query": "孕产 生育保险 多子女购房补贴 申请 户籍 官方 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             }
           ]
         },

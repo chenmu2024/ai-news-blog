@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-08T15:55:24.986836+08:00
+生成时间：2026-12-08T16:24:00.445242+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -68,10 +68,8 @@ Third-party ranking claims still require original article verification.
 - 未获取有效公开样本；不代表该类别没有热门文章。
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
-- [普通人如何读完300万字的《资治通鉴》？_快讯 - 中国出版传媒商报](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNE5nT19QN21mV0JJQ0E0OFhsc3hMaEYzUkFNdkFqNUF6YTRNNGIxMkpQS3RUY1ktQzRuMWRFb2ZmM005MmpNLTFRSFF4Rkc0clAyV0d2eGZUYWQt?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [黄宽重 | 从活的制度史迈向新的政治史——综论宋代政治史研究趋向 - 三联生活周刊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSWFVazVUN3h2aXB4OUoyLTlnSW50WWdmcXpscjRXN0hPeFpVNjVNbDVxSHF4UllVUTJ4ekhmd2pZMXV5VGx5RndGQWhKNmtvTEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [“洗白”纣王妲己？《隐秘的细节》总导演：给帝王写的历史早过时了 - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bi16OXlEdkYySnJ5U1BlYWpoMWlYZzBPcGYxY2MzTjczb0cyTVpMNjgxRGJ1T2lJNUN3b2JXeVlieG9xU1E5V3VyRmhiM0JsTjlsRGFJeHJ0WHUtUmdUYTNwY1pkZw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [25秒售空2万口，一条视频捧红“传家锅” - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [《镖人》第一季8.8分收官，对话原作者许先哲，解读历史与想象 - news.qq.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMGlVcm1LN1l3a2lGVTVPVURnMEg1VzNNOGxWcDhfRG1lWXZJTHhDWHZlR2pUWGxOSUM0WU9GekhPdjZMMzhMdUJaU3VEM1VFWEFFbXRn?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 

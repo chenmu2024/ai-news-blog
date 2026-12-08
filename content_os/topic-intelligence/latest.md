@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-08T16:24:00.445242+08:00
+生成时间：2026-12-08T16:54:26.267240+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -15,8 +15,8 @@ Third-party ranking claims still require original article verification.
 - 未获取有效公开样本；不代表该类别没有热门文章。
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
-- [教学科研党委青年干部专题读书班开班 - 华北电力大学](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [校党委理论学习中心组和校领导班子读书班开展调研学习 - 北航新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdURzaUF5N1FuUXViUXRDTlhYUnB3a2pBUFpybjU0NWhtQ1hQM0h5UUw3UXBGdk5YM2MxYUt0MTZtdk9qbktSd1VFZ0h3d2xfdm54cHNsSQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [教学科研党委青年干部专题读书班开班 - 华北电力大学](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [北京中医药大学在主题教育中探索总结“升降浮沉” 调研方法 - 中国共产党员网](https://news.google.com/rss/articles/CBMiakFVX3lxTE1hUDc4dHVvOU9LZW1ucHpSczY1SUs4am5OdnhMekZHSFZBSVFQa2c3NUkwcnBGRDFwZm9SaGlTVHdKZEtYS1k0YkJ6Nm4xX2ZFSXVmV09vWDNPTnphM0NVRkpra2pVdnBrMUE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [大后勤管理部门以高质量读书学习和调查研究推动主题教育走深走实 - 中山大学SUN YAT-SEN UNIVERSITY](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laVdJUkc0bzNpWS1sZnhLa1pCYWxnYWhNU1ZkTXZvWTMwSTdqZTNFUkJ2Nmo0bTVoTVRGdm9WV1BQS3BDd2lxRmJDUkNxZVdnTXJDNGYtQTdqWTdQOTVj?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [[主题教育分析测试中心召开调查研究专题学习研讨会 - 上海交通大学 新闻网](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OaUk5eG84cVM3eVZ2WDh4NUI2eFBLZjBWY0ZTSEpNUmNuVzk3M0VWVlNWOEtzYXZtMkFoZnI2c2hBS1YzcG0tQmtrLTNtSXAwUHlYRlI5WFpQWUZYbkcw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
@@ -104,7 +104,7 @@ Third-party ranking claims still require original article verification.
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [法治护航职场权益 依法守护幸福家庭 浔阳区司法局走进九江石化开展女职工普法宣讲 - 九江新闻网](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ob2VMS3k0dk9rRXpxcENSdGsxR0pTazJpcW5IV3dpQ05oNzdCT25kSGxjcFVqRjR6Z0VibXVfMGhjbElvSk5hUEdCNzkzSnAtUmZVdndvNlVlZk41azRZ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [职场人婚育生活状态洞察：54.46%家庭开支为男女双方AA，近四成男性愿当全职爸爸 - 21财经](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3gxRTcydnp2cE1qT0JwdG52d2U4eGttOEpqVXpNZTgyTWpTUEZuRkxRbzZGTzVWdC1ja3BxNFZEbnZndWVEdUF0R3J4RlcyOUw5X2EzTTFyemM5RFRlRjJMTTlXLWgzNTFNQXRIbXB0VU93M2RmY25SdXRCaTVXbjBwQmNINTRJc0VGcDlB?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [马景涛前妻吴佳尼分享婚姻感悟，直言不后悔结婚，最后悔的是放弃工作 - 新浪网](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hY0hrTm1ndG9IWHNDeDRydHBjdGtYZ3V6Y1VZNTFvdUdsS3RkQTlFNFBtbC1XUGFWQkxsOHRxdnRzR3VUWDlSRjVjb1E2d0JTQWdwM2phV2JCRnpHakRzd21qcFFLWXJadWpWdW5fT252NWc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [马景涛前妻吴佳尼分享婚姻感悟，直言不后悔结婚，最后悔的是放弃工作 - 新浪网](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGUtM0JvSEoza2FXS1B6ZFNvQkIyTFh6SlQzV2N1Y1ZhM2p5cXdaTzB6RGVGbzZxZEVtRVZzOWJoWjNtSVFJWTU5Q0EwMUVpcC1ZVDRsQ3YzeTRmVVdFb19icV91QmZfSFpuZERPejJVakY1eTF6aHFDWW9JMk5DY0lNdl9JR1VKWkpmQVY2a3hWTGZsLWNRZEhwQzNBcVBVQ29Mdw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [“男士优先”：中国女性面临的职场歧视和婚姻困局 - 纽约时报中文网](https://news.google.com/rss/articles/CBMic0FVX3lxTE13cmtoX0NBZ1VzOTZtVXMzTWxfa20yZm1YQVhGbHA3MzhZZmtKbHlPZFJ5QTlaOUZoRHRjUmUtM2NMM1MwenR1dFEySkRYOFZRUzUxUUo5WkRrNnNCUkV1NmNQdGhIV3hydGFrMWxZcTZQdjQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [生育成本、职场歧视、婚姻恐惧：为何越来越多中国女性不想要孩子 - BBC](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMHNnakJYSjFCTzg1dDkyUEhrMVZmb1hLMFhSamlLaFZidzYtdkNXX0pHNnN1QW1CcWNGSERwUVdxUVExaUw3T2kwWVdnNlBSRnVvc01YUl9GeUIxZzhZeGRudXpGUdIBa0FVX3lxTE51RVo4QjJZclI5SlFHa29nOVRYSlM1OEJ3NlZlTnl4bGhoNWNnaG5CaTZqNDFaWjRIemNSQzgwQWlFYjQzZzlpSTJ4V2xrdGdXcFh0SWZoc1BzdFdLM25qWnhVNmhMTXRYdlRv?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [结婚的女性，配说独立吗？上野千鹤子来信了 - huacheng.gz-cmc.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUl0SXBENWlRSDRzdlJWcUNiTC05WnBXODhrb1dTa0Frd1h4cjRIQkE5RW9sUzNzWnp5cVQ5M2hyb3Zsa3VFcHoxcU9MT3RrLUJ2NFdkV2VCY0JrU0ZzWGtoazRKdm1RSVV0Z0xTdXNtWXMzZHNiMDNHazY1TG03aHdNdmJxOW5kNEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）

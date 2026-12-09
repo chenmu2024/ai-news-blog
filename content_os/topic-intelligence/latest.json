@@ -1,12 +1,17 @@
 {
-  "generated_at": "2026-12-08T16:54:26.267240+08:00",
-  "local_date": "2026-12-08",
+  "generated_at": "2026-12-09T14:39:19.060763+08:00",
+  "local_date": "2026-12-09",
   "monetary_cost": "no paid API",
   "auto_publish": false,
   "public_ranking_discovery": {
     "status": "unavailable",
     "pages_found": 0,
     "errors": [
+      {
+        "day": "2026-12-08",
+        "status": "unavailable",
+        "reason": "ranking marker or expected day absent; do not trust snapshot"
+      },
       {
         "day": "2026-12-07",
         "status": "unavailable",
@@ -24,11 +29,6 @@
       },
       {
         "day": "2026-12-04",
-        "status": "unavailable",
-        "reason": "ranking marker or expected day absent; do not trust snapshot"
-      },
-      {
-        "day": "2026-12-03",
         "status": "unavailable",
         "reason": "ranking marker or expected day absent; do not trust snapshot"
       }
@@ -108,18 +108,6 @@
       "articles": [],
       "fallback_news_signals": [
         {
-          "title": "校党委理论学习中心组和校领导班子读书班开展调研学习 - 北航新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdURzaUF5N1FuUXViUXRDTlhYUnB3a2pBUFpybjU0NWhtQ1hQM0h5UUw3UXBGdk5YM2MxYUt0MTZtdk9qbktSd1VFZ0h3d2xfdm54cHNsSQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Tue, 14 Apr 2026 07:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
           "title": "教学科研党委青年干部专题读书班开班 - 华北电力大学",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzV1lGYXFhUzFwUTVoTzhqUzg2R1R0VzNua0RJQVpmcjU1QS16b0VJb0FIVmtMSlgzVk56T181Q2sxclNkRF8xNTk1VUN1U2Jsa29hMFZWdm1EY1ZHcVlYSDVFZXN2ajZDZnlzS0dfSmJUMmc4UVE?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -173,6 +161,18 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Mon, 05 Jun 2023 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -328,6 +328,18 @@
           "reference_only": true
         },
         {
+          "title": "2026 AI真正元年：从一人公司到AI自治社交 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rb3hkNmJJLTB0cDVTVVc4aU16Ykt5bjJQUGprZzhqVEZQSnQ0bEt5SXVUS25vWVlud2pxQzBaSHpadGFkek9qcW1BWkE1TE5jYjFoSlh4UERyOGEyVmpodw?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Mon, 09 Feb 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "Anthropic出手，一批Agent创业公司死去 - 智源社区",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aUWxWU3hIa2RRSjB5T0pGZUdFSjdsMjNLMURTZ3dsd1R0MkdSdnotcjRoYXcyXy1OZG1Lck9oaDdpcXFpZ2hlVw?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -357,18 +369,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Tue, 03 Mar 2026 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "AI Agent时代下SaaS行业的要素稀缺性转移与数据资产价值重估 - 虎嗅",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Sk9PeW56emRWaW5NbDZQU0p3amwwZWxhZC1ROE1jbVhBZWw1cVpndzB0Rk1heVZZTlBHWXNrRTN2a3FkZ1BnNXdGQVdTbTNFNERnQQ?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Sun, 22 Mar 2026 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -548,11 +548,11 @@
           "reference_only": true
         },
         {
-          "title": "2026年社保缴费新基数 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Qy1pODhmYWhFS3IwaVZCM3JDbEVGQ1NGeEtLVi1OREUtUVU1WU9hUy1HZGZhdEhaMVhaZjlwbGFDX09kVFBNS0R6ckM2eE1lejVhOGFfYTh4UnBGcGticmxzdmFaQzZzb1hUQ1BRamplMURuQXc?oc=5",
+          "title": "【民生连线】你跳过槽吗？社保医保公积金档案可得上心办！详情请进-在线访谈 - 沈阳市人民政府",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xdTdCemxyUzVYc1VZcUdxMU9Ec1loV3hKSVZTUGFDalgyeWN3Vi1fWENDVkd1RUNQRVpnR3BSNERNRmJPVGFlOEZFNVM4UnR0alRJd0h5ZDU4M1paQmhPMnhKbXJXVTU1RGo4bFV5ZGg1UkNYc2c?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Tue, 13 Jan 2026 08:00:00 GMT",
+          "indexed_at": "Wed, 21 Jul 2021 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -720,7 +720,7 @@
           "reference_only": true
         },
         {
-          "title": "《镖人》第一季8.8分收官，对话原作者许先哲，解读历史与想象 - news.qq.com",
+          "title": "《镖人》第一季8.8分收官，对话原作者许先哲，解读历史与想象 - 腾讯新闻",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMGlVcm1LN1l3a2lGVTVPVURnMEg1VzNNOGxWcDhfRG1lWXZJTHhDWHZlR2pUWGxOSUM0WU9GekhPdjZMMzhMdUJaU3VEM1VFWEFFbXRn?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
@@ -904,11 +904,11 @@
           "reference_only": true
         },
         {
-          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
+          "title": "跟着“十五五”规划建议找机遇②｜生娃“零”负担，国家来兜底 - 中国江苏网",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Q0TXNmLWp1Nzg3ckZEdmQ3YVRRcHpiamV6NFQ4bzIwa1JaRE5ObllXY2NxcEt5M3RJTE5IZWpxWGx0Zk9YM3hBVzJEamVaU081X0NZTzRUbUZvSWV0SElNZ3FBMDgyMmM3MVQ5ZFhDN0hyVmp1Z3V2VGtXMDQ0RGJzT01lX1Eyb1Jr?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
+          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -916,11 +916,11 @@
           "reference_only": true
         },
         {
-          "title": "倡导积极婚育观 精准施策稳生育 - 人民日报",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTMxSGEyYmRLLVc4M3BPNzVIR0Vqajk4Rm5kc1Y3cnA5VWp4Vk5CQjBaTUwyMENfblZpaVlzTXVhSERHY1JnNTEwRTQ5ejRCdjU4R2xUdld6ckZhbDc0d2VCY01UNDdEYzVNMm0tV3hFTDNfV3NPN1JqbkpGVUtiRw?oc=5",
+          "title": "延长产假、育儿补贴……我国生育支持政策体系初步建立 - 中青在线",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTDZDYjVUTjNrazZXeTl4MjZMLTdRMjhLOWIyZXFnajhpQktzS0hQVnZXY0I3eVpIWnN4ZlZFV3dKZVFhRW1BZV9pMnh1NkxIbW1VOC0xNEVkVGUtZXptUmRQRmFTOGc3dXVpek9WN21wUQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "indexed_at": "Thu, 11 Jul 2024 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -1112,11 +1112,11 @@
           "reference_only": true
         },
         {
-          "title": "结婚的女性，配说独立吗？上野千鹤子来信了 - huacheng.gz-cmc.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUl0SXBENWlRSDRzdlJWcUNiTC05WnBXODhrb1dTa0Frd1h4cjRIQkE5RW9sUzNzWnp5cVQ5M2hyb3Zsa3VFcHoxcU9MT3RrLUJ2NFdkV2VCY0JrU0ZzWGtoazRKdm1RSVV0Z0xTdXNtWXMzZHNiMDNHazY1TG03aHdNdmJxOW5kNEE?oc=5",
+          "title": "会里会外丨张晓兰：如果遭遇就业性别歧视，妇联会怎么帮你？ - 中国之声",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4TVdkQ2V2eG4zSHpSWXpoUFVmODF2bV9ObzRqMG5Ldy1sRl9zNzU4SVhvZFllRFhQdDA1cFpOYmsyTzg5QTF5MlJiRUNwYUNTTHcweVprcFpyNFp1R19VdTdPeDRESlVzMUtoNA?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Mon, 08 Jan 2024 08:00:00 GMT",
+          "indexed_at": "Wed, 08 Mar 2023 08:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,

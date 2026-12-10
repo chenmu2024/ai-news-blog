@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:52:55.143821+08:00",
+  "generated_at": "2026-12-10T19:23:32.428529+08:00",
   "profiles": {
     "qiezhi": {
       "sources": [
@@ -14,10 +14,9 @@
         },
         {
           "url": "https://www.12371.cn/",
-          "status": "reachable",
-          "http_status": 200,
-          "final_url": "https://www.12371.cn/",
-          "content_type": "text/html",
+          "status": "unreachable",
+          "http_status": null,
+          "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
           "role": "fallback"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:52:33.059201+08:00",
+  "generated_at": "2026-12-10T19:23:14.480283+08:00",
   "local_date": "2026-12-10",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -399,6 +399,16 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
+          "title": "File:Artificial Intelligence & AI & Machine Learning - 30212411048.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "creator": "https://www.vpnsrus.com/",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
           "title": "File:Artificial intelligence prompt completion by dalle mini.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Artificial_intelligence_prompt_completion_by_dalle_mini.jpg/960px-Artificial_intelligence_prompt_completion_by_dalle_mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
@@ -414,16 +424,6 @@
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_male_intelligence.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "BAUSCHRON",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Clickworker 3d-printed by Max Gruber.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Clickworker_3d-printed_by_Max_Gruber.jpg/960px-Clickworker_3d-printed_by_Max_Gruber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Clickworker_3d-printed_by_Max_Gruber.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0",
-          "creator": "Max Gruber",
           "rights_verified": false,
           "requires_manual_license_review": true,
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
@@ -563,9 +563,9 @@
       "fallback_news_count": 5,
       "image_candidates": [
         {
-          "title": "File:Bulacan Public Employment Service Office 13.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bulacan_Public_Employment_Service_Office_13.jpg/960px-Bulacan_Public_Employment_Service_Office_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_13.jpg",
+          "title": "File:Bulacan Public Employment Service Office 11.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -573,9 +573,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 15.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bulacan_Public_Employment_Service_Office_15.jpg/960px-Bulacan_Public_Employment_Service_Office_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_15.jpg",
+          "title": "File:Bulacan Public Employment Service Office 13.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bulacan_Public_Employment_Service_Office_13.jpg/960px-Bulacan_Public_Employment_Service_Office_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_13.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T16:23:01.924140+08:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:20:19.930283+08:00",
   "profiles": {
     "qiezhi": {
       "sources": [
@@ -107,9 +107,10 @@
         },
         {
           "url": "https://www.nhsa.gov.cn/",
-          "status": "unreachable",
-          "http_status": null,
-          "error": "<urlopen error timed out>",
+          "status": "reachable",
+          "http_status": 200,
+          "final_url": "https://www.nhsa.gov.cn/",
+          "content_type": "text/html",
           "role": "primary"
         },
         {
@@ -190,17 +191,17 @@
         },
         {
           "url": "https://www.nhc.gov.cn/",
-          "status": "reachable",
-          "http_status": 200,
-          "final_url": "https://www.nhc.gov.cn/",
-          "content_type": "text/html",
+          "status": "http_error",
+          "http_status": 412,
+          "error": "HTTP Error 412: Precondition Failed",
           "role": "primary"
         },
         {
           "url": "https://www.nhsa.gov.cn/",
-          "status": "unreachable",
-          "http_status": null,
-          "error": "<urlopen error timed out>",
+          "status": "reachable",
+          "http_status": 200,
+          "final_url": "https://www.nhsa.gov.cn/",
+          "content_type": "text/html",
           "role": "primary"
         },
         {

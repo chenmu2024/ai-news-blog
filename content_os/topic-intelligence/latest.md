@@ -1,6 +1,6 @@
 # 七公众号｜免费公开选题发现
 
-生成时间：2026-12-10T18:20:00.760842+08:00
+生成时间：2026-12-10T18:52:33.059201+08:00
 
 **研究证据，不是已完成的微信热门验证。** 缺少阅读量或公开榜单证据时，不得认定爆款。
 公开榜单新鲜度：unverifiable_single_day
@@ -35,8 +35,8 @@ Third-party ranking claims still require original article verification.
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [Agent的坠落，只用了一个夏天 - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQWm5UemVuckNBOEhWR1FIZ08zcHM4VkVjSEZXNXpHWUIzc05Ha1E4NkFsV2Y0dXBQTWRfRGNOc0ZibW03VVVFdld5SXdKQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [36氪研究院:《2026年中国AI Agent行业发展研究报告｜投资分析》 - 发现报告](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGw1TjJocmhJSkQxUGFma2NBMHc1dTJxSEFSclZQd0Q0ZGcwMmF1b2Y5Vzh5ZHV0VUg3em9iTlI2MEY3OXdGZ19zQThfNXBR?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [2026 AI真正元年：从一人公司到AI自治社交 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rb3hkNmJJLTB0cDVTVVc4aU16Ykt5bjJQUGprZzhqVEZQSnQ0bEt5SXVUS25vWVlud2pxQzBaSHpadGFkek9qcW1BWkE1TE5jYjFoSlh4UERyOGEyVmpodw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [Anthropic出手，一批Agent创业公司死去 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aUWxWU3hIa2RRSjB5T0pGZUdFSjdsMjNLMURTZ3dsd1R0MkdSdnotcjRoYXcyXy1OZG1Lck9oaDdpcXFpZ2hlVw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [2026 AI真正元年：从一人公司到AI自治社交 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rb3hkNmJJLTB0cDVTVVc4aU16Ykt5bjJQUGprZzhqVEZQSnQ0bEt5SXVUS25vWVlud2pxQzBaSHpadGFkek9qcW1BWkE1TE5jYjFoSlh4UERyOGEyVmpodw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [18 岁创业者用 OpenClaw 管 16 个 AI Agent，一个人的 Agent 公司怎么运转 - InfoQ 中文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNEE5Y28tbXgtZGxHdTlha2FNcW1YMkVNQzZodEpMWk9QV0tRbG84N0VReTV4OHJja24xNW9qaG9ZY3VzSENlUlVmZWpkbHFWakdlSEVOeU1yRWNpMEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [十年SaaS创业，一夜被AI Agent清零 - 雪球](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WGpZLWVwMU9hRE02cXlIME8xOVFaMlAyUXZKRzBvRFdLUHo0bUdFV1NpZXdoenNJUEdCNlB2NFIyVDlYcDR1RzdQcWpfOWVm?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
@@ -51,10 +51,10 @@ Third-party ranking claims still require original article verification.
 - 未获取有效公开样本；不代表该类别没有热门文章。
 
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
+- [珠海社保中断等于社保白缴吗？有哪些影响？ - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nU0hMNDR5REJkUVUwZi15aTF6Q2hMVUUzU0dlbVM1QUZFdVNyc05Mb3h0RXVpb0pjLXZuVl83VFVVWmlxV1NIbGtBaWM3UU13UDZQLTBB?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [2026深圳灵活就业社保+公积金全指南｜基数、比例、每月交多少钱 - Sohu](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mcllScGVqR3J3cGg1WHBTQmVDdTRMX3I5SllQbEVmbDUwVkNIUlY1OXpVM285LVJSRG1ud3Z0a1lQUjl3R3pSa0hoWTlIR2d3TFJv?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [2026唐山社保、公积金缴费基数 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [养老政策知多少丨广州市民最关心这些养老保险问题 - 广州市人民政府](https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRzZOT0lCRUpyeEVMaXBLYk9hQ3JkbFV4bzhqX2RMcFNRb0RrMGIxeUFyOGJfbEdDRW9xQ3VkMUZROHU4ZldpSUNwNWgwd3R3dnVfX3BYZEdyWFNySHFSbWxTbUV6SVl3UjVxSkNiZUQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
-- [2026年上海社保新政解读：养老金、公积金、生育保险、高温津贴！ - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdDBma2ZHaGx6bU9idk55UmFpWE9pMnFwZXBDLVZXZHhOTnNuT012bkY3WUo5MC1QQjlxRHRhY0d6VnRqSkhPRnRrSHBjYkNYdW5yX3B3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [2026唐山社保、公积金缴费基数 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bVZROVltYzBGRWoyZWRfd2JzN0FyX1ZfYUtSV0ItcnhWMmx2SndrcEdqSXZZd1JadWhRWTlJTWdBVmxuRlN2QzF1MVB1M1JIMGdPb3h3?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [【民生连线】你跳过槽吗？社保医保公积金档案可得上心办！详情请进-在线访谈 - 沈阳市人民政府](https://news.google.com/rss/articles/CBMidkFVX3lxTE8xdTdCemxyUzVYc1VZcUdxMU9Ec1loV3hKSVZTUGFDalgyeWN3Vi1fWENDVkd1RUNQRVpnR3BSNERNRmJPVGFlOEZFNVM4UnR0alRJd0h5ZDU4M1paQmhPMnhKbXJXVTU1RGo4bFV5ZGg1UkNYc2c?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 
 **第三方公开榜单（仅榜单声称热度，非文章阅读数核验）：** 0
@@ -70,6 +70,7 @@ Third-party ranking claims still require original article verification.
 **独立新闻RSS备用线索（非微信文章、非热门证据）：**
 - [AI赋能沉浸式读史，少儿通鉴APP践行2025素养教育新范式 - 中华网](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2eGdPQnlaclotT0ZMVUdXdmFaWkpuLU90NURONy1YbXBzQW1RZVhFcW1hTHFoMzUtM3BOT0tMWXhuNGpudWw0X0stT0ZuTXF4NVhXYV9RQUNRWV8zNnc?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [黄宽重 | 从活的制度史迈向新的政治史——综论宋代政治史研究趋向 - 三联生活周刊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSWFVazVUN3h2aXB4OUoyLTlnSW50WWdmcXpscjRXN0hPeFpVNjVNbDVxSHF4UllVUTJ4ekhmd2pZMXV5VGx5RndGQWhKNmtvTEE?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
+- [“洗白”纣王妲己？《隐秘的细节》总导演：给帝王写的历史早过时了 - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bi16OXlEdkYySnJ5U1BlYWpoMWlYZzBPcGYxY2MzTjczb0cyTVpMNjgxRGJ1T2lJNUN3b2JXeVlieG9xU1E5V3VyRmhiM0JsTjlsRGFJeHJ0WHUtUmdUYTNwY1pkZw?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [25秒售空2万口，一条视频捧红“传家锅” - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 - [《镖人》第一季8.8分收官，对话原作者许先哲，解读历史与想象 - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMGlVcm1LN1l3a2lGVTVPVURnMEg1VzNNOGxWcDhfRG1lWXZJTHhDWHZlR2pUWGxOSUM0WU9GekhPdjZMMzhMdUJaU3VEM1VFWEFFbXRn?oc=5)（免费新闻RSS备用线索；并非微信热度，事实仍需核验）
 

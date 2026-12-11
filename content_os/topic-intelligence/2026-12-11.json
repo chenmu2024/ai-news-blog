@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:31:36.415109+08:00",
+  "generated_at": "2026-12-11T19:49:29.335436+08:00",
   "local_date": "2026-12-11",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -71,7 +71,7 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
@@ -81,8 +81,8 @@
             },
             {
               "query": "毛选 调查研究 工作 方法 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             }
           ]
         },
@@ -156,11 +156,11 @@
           "reference_only": true
         },
         {
-          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
+          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -168,11 +168,11 @@
           "reference_only": true
         },
         {
-          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
+          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -399,6 +399,16 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
+          "title": "File:Artificial Intelligence & AI & Machine Learning - 30212411048.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "creator": "https://www.vpnsrus.com/",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
           "title": "File:Artificial intelligence prompt completion by dalle mini.jpg",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Artificial_intelligence_prompt_completion_by_dalle_mini.jpg/960px-Artificial_intelligence_prompt_completion_by_dalle_mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
@@ -414,16 +424,6 @@
           "source_page_url": "https://commons.wikimedia.org/wiki/File:Artificial_male_intelligence.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "BAUSCHRON",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Clickworker 3d-printed by Max Gruber.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Clickworker_3d-printed_by_Max_Gruber.jpg/960px-Clickworker_3d-printed_by_Max_Gruber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Clickworker_3d-printed_by_Max_Gruber.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0",
-          "creator": "Max Gruber",
           "rights_verified": false,
           "requires_manual_license_review": true,
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
@@ -563,9 +563,9 @@
       "fallback_news_count": 5,
       "image_candidates": [
         {
-          "title": "File:Bulacan Public Employment Service Office 01.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bulacan_Public_Employment_Service_Office_01.jpg/960px-Bulacan_Public_Employment_Service_Office_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_01.jpg",
+          "title": "File:Bulacan Public Employment Service Office 02.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bulacan_Public_Employment_Service_Office_02.jpg/960px-Bulacan_Public_Employment_Service_Office_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_02.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -573,9 +573,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 11.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
+          "title": "File:Bulacan Public Employment Service Office 13.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bulacan_Public_Employment_Service_Office_13.jpg/960px-Bulacan_Public_Employment_Service_Office_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_13.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -583,9 +583,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 12.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_12.jpg",
+          "title": "File:Bulacan Public Employment Service Office 14.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bulacan_Public_Employment_Service_Office_14.jpg/960px-Bulacan_Public_Employment_Service_Office_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_14.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -603,9 +603,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 17.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
+          "title": "File:Bulacan Public Employment Service Office 18.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -720,7 +720,7 @@
           "reference_only": true
         },
         {
-          "title": "25秒售空2万口，一条视频捧红“传家锅” - 36Kr",
+          "title": "25秒售空2万口，一条视频捧红“传家锅” - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
@@ -831,7 +831,7 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
@@ -841,8 +841,8 @@
             },
             {
               "query": "孕产 生育保险 多子女购房补贴 申请 户籍 官方 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             }
           ]
         },
@@ -856,9 +856,9 @@
           "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "general_news_fallback": {
-          "status": "error",
-          "count": 0,
-          "message": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "count": 6,
+          "note": "Non-WeChat news clues only; facts require primary verification."
         },
         "public_rankings": {
           "status": "no_profile_match",
@@ -866,8 +866,81 @@
         }
       },
       "articles": [],
-      "fallback_news_signals": [],
-      "fallback_news_count": 0,
+      "fallback_news_signals": [
+        {
+          "title": "太原推出十九条惠民实举，生娃养娃有啥红利 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4M0pXS2NMa3ZlTkx5R29TSVlrbHI4S0JfT1Q0VmkwcmVISzE3RkE3LWZCNlJqRWFRMW10RU1NWFloSkM1VG1oemsyMFM?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Wed, 09 Dec 2026 03:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "发钱了！3000多元已入账！湖北很多人已领到- 湖北日报新闻客户端 - 湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kUGsxRDdwRmNBMFhHbWJEWUVLODRKSVJ3Z0tjRFloU3FMOEdKcXFxRGEtWHFvdUdkdGtmLU1OU0NWUVlqOFJDUDVQQ3Nfd0RXTWd1SHpLODQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Tue, 27 Jan 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "育儿补贴制度详解来了（大健康观察） - 人民日报",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDE1YU16RHVDZjRleTVVUTI5T2xieU5kTXVoSlBfRmpoaVBMbVVyUFo1SUI5bUl6WnZnR3dtRVpMQ1ZiTHBCaGY5U2ZWVnpQYlpndTBEd21qd1pabmUwTGhITVZvU2xOemdFcllPbzAyM3I0RnlJREREZV9tTlRsemo3dGU?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Fri, 01 Aug 2025 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "科学与健康丨全方位支持 降低生育养育教育成本 - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44a2FJU29FVEo5NlJVbUZhN0dxR2p2bmpOWDRJWGRFOGVKM0pJdk9xQkR4Z3h3SjVDR2hJNjJBNm50emU0cDJwb0VnLWFYT0xCM3pfSjY3T3NHZ2tJNEhoOVZmODkyaVduZmxMQmFFUG5jTkp2akx5TEMwdlJuNU0?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 17 Jan 2026 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "生育补贴怎么补？“带娃难”如何缓解？各地持续探索完善→ - 华龙网",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTJjQVp3UFBoQzYtb1k0YWJaMHRuRlJZYm1iRkViM00wSElISFhmOGF6RUtDRHota3huYy1lYU5MRVdTcWFlTjE3VVVTYlhMNkFxdTVXR21oRFJ2YXprV3NaM0pFdDdYeUVYR1p0M3F2U2d6Q0EwYmd1V2JhUmdFWkc1ZnRaZV85THJRZDJOUWhmQQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Sat, 28 Dec 2024 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
+          "title": "跟着“十五五”规划建议找机遇②｜生娃“零”负担，国家来兜底 - 中国江苏网",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Q0TXNmLWp1Nzg3ckZEdmQ3YVRRcHpiamV6NFQ4bzIwa1JaRE5ObllXY2NxcEt5M3RJTE5IZWpxWGx0Zk9YM3hBVzJEamVaU081X0NZTzRUbUZvSWV0SElNZ3FBMDgyMmM3MVQ5ZFhDN0hyVmp1Z3V2VGtXMDQ0RGJzT01lX1Eyb1Jr?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Thu, 18 Dec 2025 08:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        }
+      ],
+      "fallback_news_count": 6,
       "image_candidates": [
         {
           "title": "File:Agreement on Family Child Care Providers (11983499754).jpg",
@@ -1015,6 +1088,18 @@
           "reference_only": true
         },
         {
+          "title": "“男士优先”：中国女性面临的职场歧视和婚姻困局 - 纽约时报中文网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cmtoX0NBZ1VzOTZtVXMzTWxfa20yZm1YQVhGbHA3MzhZZmtKbHlPZFJ5QTlaOUZoRHRjUmUtM2NMM1MwenR1dFEySkRYOFZRUzUxUUo5WkRrNnNCUkV1NmNQdGhIV3hydGFrMWxZcTZQdjQ?oc=5",
+          "platform": "google_news_general_non_wechat",
+          "published_at": null,
+          "indexed_at": "Wed, 17 Jul 2019 07:00:00 GMT",
+          "account": null,
+          "heat": null,
+          "heat_verified": false,
+          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
+          "reference_only": true
+        },
+        {
           "title": "生育成本、职场歧视、婚姻恐惧：为何越来越多中国女性不想要孩子 - BBC",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMHNnakJYSjFCTzg1dDkyUEhrMVZmb1hLMFhSamlLaFZidzYtdkNXX0pHNnN1QW1CcWNGSERwUVdxUVExaUw3T2kwWVdnNlBSRnVvc01YUl9GeUIxZzhZeGRudXpGUdIBa0FVX3lxTE51RVo4QjJZclI5SlFHa29nOVRYSlM1OEJ3NlZlTnl4bGhoNWNnaG5CaTZqNDFaWjRIemNSQzgwQWlFYjQzZzlpSTJ4V2xrdGdXcFh0SWZoc1BzdFdLM25qWnhVNmhMTXRYdlRv?oc=5",
           "platform": "google_news_general_non_wechat",
@@ -1032,18 +1117,6 @@
           "platform": "google_news_general_non_wechat",
           "published_at": null,
           "indexed_at": "Wed, 08 Mar 2023 08:00:00 GMT",
-          "account": null,
-          "heat": null,
-          "heat_verified": false,
-          "verification": "general news discovery only; not a WeChat article or independently verified popularity",
-          "reference_only": true
-        },
-        {
-          "title": "还把《如懿传》当宫斗职场？这是伪装成职场的婚姻啊！ - wenhui.whb.cn",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nUVJvdHFfanl2OGxLdTFqaklsSHc5YkpXQ2UtSE1tMDJDLUt3aWlMVktjSDhoQ2JEZGNfcXF4SzVrMmkyckZMQjRGeHU4TW9lYi1VM0UzM3JzaXc1SHdJaGhEN2RvZw?oc=5",
-          "platform": "google_news_general_non_wechat",
-          "published_at": null,
-          "indexed_at": "Thu, 27 Sep 2018 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -1150,13 +1223,13 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
               "query": "2026 女明星 Jisoo 张员瑛 杨幂 机场穿搭 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             },
             {
               "query": "女明星 Jisoo Jennie 宋慧乔 刘亦菲 机场 穿搭 公众号",

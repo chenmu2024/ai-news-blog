@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:11:23.789206+08:00",
+  "generated_at": "2026-12-11T20:39:05.582891+08:00",
   "local_date": "2026-12-11",
   "monetary_cost": "no paid API",
   "auto_publish": false,
@@ -156,11 +156,11 @@
           "reference_only": true
         },
         {
-          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
+          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -168,11 +168,11 @@
           "reference_only": true
         },
         {
-          "title": "深学细照笃行，让主题教育在清华“落地生花”! - 清华大学",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTHB4VGNDNkZ4NFB6Z1FudG5nN0JUSTFhcjVkRE1waWJpekwxM3l4cEdJZTRQVkhtcTRBelZkbXN2bGlRdDNiWWlQSVF0UUQ4dGlPRnJPZEpTcTh5?oc=5",
+          "title": "新疆维吾尔自治区司法厅以实干担当推动主题教育扎实有效开展 - 中华人民共和国司法部",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTRkYVN3VDd0cXNJOXdUaUx2d0VEM180NHNjZHU1RzQxLVFHX2dWbkxmRmxLaVg3dC1zcmZWMTY5b3Frakg1MFo2ajRZWVRCVENLUmtDWXZTRGxnc2NMa19OOFNpWlYyTFRVcWJ3RE1tSGlieThxREJGWUZaRUlKem8xdGVrRkNQLVgxT0Nqc0o5M0NKZGsxV3h3bXZMUjUtaHlsWEpqSzlwSS1ZVjhtdlBocw?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,
-          "indexed_at": "Fri, 12 May 2023 07:00:00 GMT",
+          "indexed_at": "Fri, 02 Jun 2023 07:00:00 GMT",
           "account": null,
           "heat": null,
           "heat_verified": false,
@@ -267,13 +267,13 @@
           ]
         },
         "google_news_index": {
-          "status": "error",
+          "status": "empty",
           "count": 0,
           "attempts": [
             {
               "query": "AI Agent 独立开发 SaaS 一人公司 公众号",
-              "status": "error",
-              "message": "HTTP Error 429: Too Many Requests"
+              "status": "ok",
+              "count": 0
             },
             {
               "query": "AI创业 SaaS 独立开发者 真实案例 公众号",
@@ -563,9 +563,9 @@
       "fallback_news_count": 5,
       "image_candidates": [
         {
-          "title": "File:Bulacan Public Employment Service Office 01.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bulacan_Public_Employment_Service_Office_01.jpg/960px-Bulacan_Public_Employment_Service_Office_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_01.jpg",
+          "title": "File:Bulacan Public Employment Service Office 02.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bulacan_Public_Employment_Service_Office_02.jpg/960px-Bulacan_Public_Employment_Service_Office_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_02.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -573,19 +573,9 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 11.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bulacan_Public_Employment_Service_Office_11.jpg/960px-Bulacan_Public_Employment_Service_Office_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_11.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "creator": "FBenjr123",
-          "rights_verified": false,
-          "requires_manual_license_review": true,
-          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
-        },
-        {
-          "title": "File:Bulacan Public Employment Service Office 12.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bulacan_Public_Employment_Service_Office_12.jpg/960px-Bulacan_Public_Employment_Service_Office_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_12.jpg",
+          "title": "File:Bulacan Public Employment Service Office 13.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bulacan_Public_Employment_Service_Office_13.jpg/960px-Bulacan_Public_Employment_Service_Office_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_13.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -603,9 +593,19 @@
           "usage": "illustrative inspiration only; never infer actual celebrity outfit"
         },
         {
-          "title": "File:Bulacan Public Employment Service Office 17.jpg",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bulacan_Public_Employment_Service_Office_17.jpg/960px-Bulacan_Public_Employment_Service_Office_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_17.jpg",
+          "title": "File:Bulacan Public Employment Service Office 16.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bulacan_Public_Employment_Service_Office_16.jpg/960px-Bulacan_Public_Employment_Service_Office_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_16.jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "creator": "FBenjr123",
+          "rights_verified": false,
+          "requires_manual_license_review": true,
+          "usage": "illustrative inspiration only; never infer actual celebrity outfit"
+        },
+        {
+          "title": "File:Bulacan Public Employment Service Office 18.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bulacan_Public_Employment_Service_Office_18.jpg/960px-Bulacan_Public_Employment_Service_Office_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Bulacan_Public_Employment_Service_Office_18.jpg",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "creator": "FBenjr123",
           "rights_verified": false,
@@ -720,7 +720,7 @@
           "reference_only": true
         },
         {
-          "title": "25秒售空2万口，一条视频捧红“传家锅” - 36Kr",
+          "title": "25秒售空2万口，一条视频捧红“传家锅” - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaHZDZUU2UHlUVmhkaWFRVml6RlZiLUN0WGx2VXJvdVVGWmdxSWk2Q3lGb3NpcUdNbGI2R2M5X1ZjYklGRjdXdkpOaXFRQQ?oc=5",
           "platform": "google_news_general_non_wechat",
           "published_at": null,

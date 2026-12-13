@@ -1,13 +1,7 @@
 name: Free Topic Scan Unit Tests
 
 on:
-  pull_request:
-    paths:
-      - "content_os/free_topic_scan.py"
-      - "content_os/public_rankings.py"
-      - "content_os/tests/test_public_rankings.py"
-      - "content_os/tests/test_free_topic_scan.py"
-      - ".github/workflows/topic-intelligence-free-tests.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

@@ -1,30 +1,8 @@
 name: Free WeChat Topic Discovery
 
 on:
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/free_topic_scan.py"
-      - "content_os/build_editorial_shortlist.py"
-      - "content_os/editorial_intelligence.py"
-      - "content_os/source_health.py"
-      - "content_os/source_registry.json"
-      - "content_os/reading_feedback.py"
-      - "content_os/reading-feedback/manual.jsonl"
-      - "content_os/public_rankings.py"
-      - "content_os/tests/test_free_topic_scan.py"
-      - "content_os/tests/test_public_rankings.py"
-      - ".github/workflows/topic-intelligence-free.yml"
-  schedule:
-    # 06:10 Asia/Shanghai. This is a research archive only.
-    - cron: "10 22 * * *"
-    # 06:50 Asia/Shanghai: free recovery scan when the first run is delayed.
-    - cron: "50 22 * * *"
-    # 07:30 and 07:55 China-time backup windows before the 08:20 writing task.
-    # GitHub scheduled jobs are best-effort, not guaranteed to start on time.
-    - cron: "30 23 * * *"
-    - cron: "55 23 * * *"
 
 permissions:
   contents: write

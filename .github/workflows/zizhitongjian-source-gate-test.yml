@@ -1,15 +1,7 @@
 name: Zizhi Tongjian Source Gate Tests
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "zizhitongjian/source_gate.py"
-      - "zizhitongjian/publish_draft.py"
-      - "zizhitongjian/tests/**"
-      - "content_os/quality_gate.py"
-      - ".github/workflows/zizhitongjian-draft.yml"
-      - ".github/workflows/zizhitongjian-source-gate-test.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 jobs:

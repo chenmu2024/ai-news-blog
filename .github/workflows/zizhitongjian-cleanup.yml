@@ -1,10 +1,8 @@
 name: Zizhi Tongjian One-time Draft Cleanup
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "zizhitongjian/cleanup_drafts.py"
+  # Project paused 2026-12-13; manual execution only.
+  workflow_dispatch:
 
 jobs:
   cleanup:

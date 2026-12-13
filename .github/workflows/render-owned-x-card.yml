@@ -1,10 +1,8 @@
 name: Render owned X editorial card
 on:
-  push:
-    paths:
-      - 'media/x/2026-10-28-lfm3.svg'
-      - '.github/workflows/render-owned-x-card.yml'
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:

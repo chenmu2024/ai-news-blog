@@ -1,9 +1,7 @@
 name: Replace seven reviewed October 13 drafts in place
 
 on:
-  push:
-    branches: [main]
-    paths: ["content_os/revisions/2026-10-13/authorization.json"]
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

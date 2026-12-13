@@ -1,16 +1,7 @@
 name: Parenting Publisher Tests
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "parenting/publish_draft.py"
-      - "parenting/STYLE.md"
-      - "content_os/quality_gate.py"
-      - "content_os/editorial_guard.py"
-      - "content_os/tests/test_editorial_guard.py"
-      - ".github/workflows/parenting-draft.yml"
-      - ".github/workflows/parenting-tests.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 jobs:

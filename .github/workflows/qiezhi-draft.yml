@@ -1,10 +1,7 @@
 name: Qiezhi WeChat Draft Bridge
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "qiezhi/archive/*.md"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 concurrency:

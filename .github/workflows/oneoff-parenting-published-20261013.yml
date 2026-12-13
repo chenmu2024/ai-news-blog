@@ -1,9 +1,8 @@
 name: One-off missing E draft published-index read-only check
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/oneoff-parenting-published-20261013.yml"
+  # Project paused 2026-12-13; manual execution only.
+  workflow_dispatch:
+
 permissions:
   contents: read
 jobs:

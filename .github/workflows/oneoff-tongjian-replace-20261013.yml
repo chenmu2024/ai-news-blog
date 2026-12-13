@@ -1,9 +1,8 @@
 name: One-off verified October 13 Tongjian in-place draft replacement
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/oneoff-tongjian-replace-20261013.yml"
+  # Project paused 2026-12-13; manual execution only.
+  workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:

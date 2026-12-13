@@ -1,14 +1,7 @@
 name: Jingyun Diary Tests
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "jingyun/publish_draft.py"
-      - "jingyun/STYLE.md"
-      - "content_os/quality_gate.py"
-      - ".github/workflows/jingyun-draft.yml"
-      - ".github/workflows/jingyun-tests.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 jobs:

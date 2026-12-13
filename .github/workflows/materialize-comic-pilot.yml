@@ -1,10 +1,8 @@
 name: Materialize Pilot Comic Art
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'content_os/asset-source/comic-pilot-20261014.zip'
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:

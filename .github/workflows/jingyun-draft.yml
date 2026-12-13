@@ -1,10 +1,7 @@
 name: Jingyun Diary WeChat Draft Bridge
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "jingyun/archive/*.md"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 concurrency:

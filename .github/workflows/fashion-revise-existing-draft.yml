@@ -1,10 +1,7 @@
 name: Fashion In-place Existing Draft Revision
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "fashion/revisions/*.md"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 concurrency:

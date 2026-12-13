@@ -1,17 +1,8 @@
 name: Content OS Production Handoff Watchdog
 
 on:
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
-  schedule:
-    # 09:20 and 11:45 Asia/Shanghai. Never drafts or overwrites articles.
-    - cron: "20 1 * * *"
-    - cron: "45 3 * * *"
-  push:
-    branches: [main]
-    paths:
-      - "content_os/production_preflight.py"
-      - "content_os/tests/test_production_preflight.py"
-      - ".github/workflows/content-os-production-watchdog.yml"
 
 permissions:
   contents: write

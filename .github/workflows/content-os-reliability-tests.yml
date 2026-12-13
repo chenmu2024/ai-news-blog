@@ -1,30 +1,7 @@
 name: Content OS Reliability Regression Suite
 
 on:
-  pull_request:
-    branches: [main]
-  push:
-    branches: [main]
-    paths:
-      - "content_os/*.py"
-      - "content_os/*.json"
-      - "content_os/*.md"
-      - "content_os/tests/**"
-      - "content_os/humanizer/**"
-      - "content_os/editorial-reviews/**"
-      - "AGENTS.md"
-      - ".github/workflows/*-draft.yml"
-      - ".github/workflows/draft-health-audit.yml"
-      - ".github/workflows/content-os-reliability-tests.yml"
-      - "qiezhi/publish_draft.py"
-      - "wechat/publish_draft.py"
-      - "business/publish_draft.py"
-      - "zizhitongjian/publish_draft.py"
-      - "parenting/publish_draft.py"
-      - "jingyun/publish_draft.py"
-      - "fashion/publish_draft.py"
-  schedule:
-    - cron: "45 23 * * *"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

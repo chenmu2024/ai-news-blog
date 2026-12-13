@@ -1,11 +1,7 @@
 name: User Authorized Six AI-image Redrafts
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/redrafts/**/2026-10-12.md"
-      - "content_os/assets/ai-scenes/**/2026-10-12/**"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

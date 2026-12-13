@@ -1,16 +1,7 @@
 name: Fashion Image-first Tests
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "fashion/image_gate.py"
-      - "fashion/publish_draft.py"
-      - "fashion/STYLE.md"
-      - "fashion/SOURCE_POLICY.md"
-      - "content_os/quality_gate.py"
-      - ".github/workflows/fashion-draft.yml"
-      - ".github/workflows/fashion-tests.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 jobs:

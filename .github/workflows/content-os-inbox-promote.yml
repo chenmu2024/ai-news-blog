@@ -1,24 +1,8 @@
 name: Content OS Verified Candidate Promotion
 
 on:
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/inbox/**"
-      - "content_os/draft-approvals/**"
-      - "content_os/editorial-reviews/**"
-      - "content_os/editorial_review.py"
-      - "content_os/PRODUCTION_BRIEF.md"
-      - "content_os/editorial-feedback.json"
-      - "content_os/asset-staging/**"
-      - "content_os/ingest_ai_assets.py"
-      - "content_os/inbox_promote.py"
-      - "content_os/prearchive_validate.py"
-      - "content_os/tests/test_inbox_promote.py"
-      - "content_os/safe_dispatch.py"
-      - "content_os/tests/test_safe_dispatch.py"
-      - ".github/workflows/content-os-inbox-promote.yml"
 
 permissions:
   contents: write

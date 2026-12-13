@@ -1,10 +1,7 @@
 name: Jingyun Approved Draft Update
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/approved-revisions/jingyun/*.md"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

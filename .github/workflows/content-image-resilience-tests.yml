@@ -1,19 +1,7 @@
 name: Content OS Image Preflight Tests
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/image_resilience.py"
-      - "content_os/tests/test_image_resilience.py"
-      - "qiezhi/publish_draft.py"
-      - "wechat/publish_draft.py"
-      - "business/publish_draft.py"
-      - "zizhitongjian/publish_draft.py"
-      - "parenting/publish_draft.py"
-      - "jingyun/publish_draft.py"
-      - "fashion/publish_draft.py"
-      - ".github/workflows/content-image-resilience-tests.yml"
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
 
 permissions:

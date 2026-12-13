@@ -1,29 +1,8 @@
 name: Seven WeChat Draft Health Audit
 
 on:
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "content_os/daily_healthcheck.py"
-      - "content_os/title_decisions.py"
-      - "content_os/title-decisions/**"
-      - "content_os/draft_preflight.py"
-      - "content_os/gate_trace.py"
-      - "content_os/publish_readiness.py"
-      - "content_os/image_preflight.py"
-      - "content_os/draft_journal.py"
-      - "content_os/reconcile_confirmed.py"
-      - "content_os/recover_readback.py"
-      - "content_os/public_draft_contract.py"
-      - "content_os/tests/test_public_draft_contract.py"
-      - "content_os/tests/test_reconcile_confirmed.py"
-      - "content_os/tests/test_publish_readiness.py"
-      - ".github/workflows/draft-health-audit.yml"
-      - "content_os/tests/test_draft_*.py"
-  schedule:
-    # 10:15 and 13:15 Asia/Shanghai; independent of the 08:20 writing task.
-    - cron: "15 2,5 * * *"
 
 permissions:
   contents: write

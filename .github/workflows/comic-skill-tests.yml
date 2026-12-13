@@ -1,16 +1,8 @@
 name: Comic Skill Structural Regression
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'skills/wechat-comic-content-os/**'
-      - 'content_os/comic_gate.py'
-      - 'content_os/tests/test_comic_gate.py'
-      - 'content_os/publish_readiness.py'
-      - 'content_os/visual_gate.py'
-      - 'content_os/image_resilience.py'
-      - '.github/workflows/comic-skill-tests.yml'
+  # Project paused 2026-12-13; manual execution only.
   workflow_dispatch:
+
 permissions:
   contents: read
 jobs:
